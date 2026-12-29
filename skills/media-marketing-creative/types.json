@@ -1,0 +1,95 @@
+{
+  "advertising-campaign": {
+    "name": {"en": "Advertising campaign", "id": "Kampanye iklan"},
+    "risks": [{"en": "Client approval takes several rounds", "id": "Persetujuan klien berulang"}],
+    "phases": [
+      {"en": "Strategy", "id": "Strategi", "tasks": [
+        ["Agree brief and audience", "Sepakati brief dan audiens", 5, "STR", "Campaign brief", "Brief kampanye", false],
+        ["Plan media and budget", "Rencanakan media dan anggaran", 6, "MED", "Media plan", "Rencana media", false]
+      ]},
+      {"en": "Creative", "id": "Kreatif", "tasks": [
+        ["Develop concept", "Kembangkan konsep", 10, "CRE", "Creative concept", "Konsep kreatif", false],
+        ["Produce assets", "Produksi materi", 15, "PRD", "Final assets", "Materi final", false]
+      ]},
+      {"en": "Run", "id": "Tayang", "tasks": [
+        ["Launch and optimise", "Tayangkan dan optimalkan", 30, "MED", "Performance data", "Data kinerja", false],
+        ["Report results", "Laporkan hasil", 5, "STR", "Campaign report", "Laporan kampanye", false]
+      ]}
+    ]
+  },
+  "film-production": {
+    "name": {"en": "Film production", "id": "Produksi film"},
+    "risks": [{"en": "Weather or cast changes move shoot days", "id": "Cuaca atau pemain menggeser hari syuting"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Finalise script", "Finalkan skenario", 20, "CRE", "Locked script", "Skenario final", false],
+        ["Budget and finance", "Anggarkan dan danai", 15, "PM", "Budget", "Anggaran", false]
+      ]},
+      {"en": "Pre-production", "id": "Praproduksi", "tasks": [
+        ["Cast, locate and schedule", "Casting, lokasi dan jadwal", 25, "PRD", "Shooting schedule", "Jadwal syuting", false]
+      ]},
+      {"en": "Production", "id": "Produksi", "tasks": [
+        ["Shoot", "Syuting", 30, "PRD", "Footage", "Rekaman", false]
+      ]},
+      {"en": "Post and release", "id": "Pascaproduksi dan rilis", "tasks": [
+        ["Edit, sound and colour", "Edit, suara dan warna", 40, "CRE", "Master", "Master", false],
+        ["Plan distribution and promotion", "Rencanakan distribusi dan promosi", 20, "MED", "Release plan", "Rencana rilis", true],
+        ["Release", "Rilis", 5, "STR", "Release record", "Catatan rilis", false]
+      ]}
+    ]
+  },
+  "branding": {
+    "name": {"en": "Branding", "id": "Branding"},
+    "risks": [{"en": "Trademark search blocks the name", "id": "Penelusuran merek menolak nama"}],
+    "phases": [
+      {"en": "Research", "id": "Riset", "tasks": [
+        ["Research audience and competitors", "Riset audiens dan pesaing", 15, "STR", "Brand research", "Riset merek", false],
+        ["Define positioning", "Tetapkan positioning", 5, "STR", "Positioning", "Positioning", false]
+      ]},
+      {"en": "Identity", "id": "Identitas", "tasks": [
+        ["Create name and visual identity", "Buat nama dan identitas visual", 20, "CRE", "Identity system", "Sistem identitas", false],
+        ["Clear trademark", "Periksa dan daftarkan merek", 10, "PM", "Trademark filing", "Pendaftaran merek", false]
+      ]},
+      {"en": "Rollout", "id": "Penerapan", "tasks": [
+        ["Produce guidelines and materials", "Buat panduan dan materi", 15, "PRD", "Brand guideline", "Panduan merek", false],
+        ["Launch brand", "Luncurkan merek", 10, "MED", "Launch", "Peluncuran", false]
+      ]}
+    ]
+  },
+  "content-production": {
+    "name": {"en": "Content production", "id": "Produksi konten"},
+    "risks": [{"en": "Publishing calendar slips", "id": "Kalender tayang mundur"}],
+    "phases": [
+      {"en": "Plan", "id": "Rencana", "tasks": [
+        ["Set content goals and calendar", "Tetapkan tujuan dan kalender konten", 5, "STR", "Editorial calendar", "Kalender editorial", false],
+        ["Choose channels and measures", "Pilih kanal dan ukuran", 3, "MED", "Channel plan", "Rencana kanal", false]
+      ]},
+      {"en": "Produce", "id": "Produksi", "tasks": [
+        ["Write and design content", "Tulis dan desain konten", 20, "CRE", "Drafts", "Draf", false],
+        ["Shoot and edit video", "Rekam dan sunting video", 20, "PRD", "Videos", "Video", true]
+      ]},
+      {"en": "Publish", "id": "Tayang", "tasks": [
+        ["Review and publish", "Tinjau dan terbitkan", 10, "PM", "Published content", "Konten tayang", false],
+        ["Analyse performance", "Analisis kinerja", 5, "MED", "Performance report", "Laporan kinerja", false]
+      ]}
+    ]
+  },
+  "public-relations": {
+    "name": {"en": "Public relations", "id": "Hubungan masyarakat"},
+    "risks": [{"en": "A negative story breaks during the programme", "id": "Muncul pemberitaan negatif"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Map stakeholders and media", "Petakan pemangku kepentingan dan media", 5, "STR", "Stakeholder map", "Peta pemangku kepentingan", false],
+        ["Prepare messages and crisis plan", "Siapkan pesan dan rencana krisis", 8, "CRE", "Message house", "Pesan kunci", false]
+      ]},
+      {"en": "Activation", "id": "Aktivasi", "tasks": [
+        ["Brief spokespeople", "Latih juru bicara", 3, "PM", "Briefing record", "Catatan briefing", false],
+        ["Release news and hold events", "Rilis berita dan adakan acara", 15, "MED", "Releases", "Siaran pers", false]
+      ]},
+      {"en": "Evaluation", "id": "Evaluasi", "tasks": [
+        ["Monitor coverage and sentiment", "Pantau liputan dan sentimen", 20, "MED", "Coverage report", "Laporan liputan", false],
+        ["Review with leadership", "Tinjau bersama pimpinan", 2, "STR", "Review record", "Catatan tinjauan", false]
+      ]}
+    ]
+  }
+}

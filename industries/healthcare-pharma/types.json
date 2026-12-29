@@ -1,0 +1,80 @@
+{
+  "hospital-development": {
+    "name": {"en": "Hospital development", "id": "Pengembangan rumah sakit"},
+    "risks": [{"en": "Medical equipment delivery is late", "id": "Pengiriman alat kesehatan terlambat"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Define services and capacity", "Tetapkan layanan dan kapasitas", 20, "CLN", "Clinical brief", "Brief klinis", false],
+        ["Design facility", "Rancang fasilitas", 40, "FAC", "Facility design", "Desain fasilitas", false]
+      ]},
+      {"en": "Approval", "id": "Perizinan", "tasks": [
+        ["Obtain licences", "Urus perizinan", 45, "REG", "Licences", "Izin", false]
+      ]},
+      {"en": "Build and equip", "id": "Bangun dan lengkapi", "tasks": [
+        ["Construct facility", "Bangun fasilitas", 200, "FAC", "Completed facility", "Fasilitas selesai", false],
+        ["Procure medical equipment", "Adakan alat kesehatan", 120, "CLN", "Equipment", "Peralatan", true],
+        ["Set up patient records", "Siapkan rekam medis", 60, "DAT", "Records system", "Sistem rekam medis", true]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Train staff and run drills", "Latih staf dan simulasi", 15, "QA", "Readiness report", "Laporan kesiapan", false]
+      ]}
+    ]
+  },
+  "pharmaceutical-production": {
+    "name": {"en": "Pharmaceutical production", "id": "Produksi farmasi"},
+    "risks": [{"en": "Validation batch fails specification", "id": "Batch validasi gagal spesifikasi"}],
+    "phases": [
+      {"en": "Transfer", "id": "Transfer teknologi", "tasks": [
+        ["Transfer process and methods", "Transfer proses dan metode", 30, "QA", "Transfer report", "Laporan transfer", false],
+        ["Plan regulatory filing", "Rencanakan registrasi", 10, "REG", "Filing plan", "Rencana registrasi", false]
+      ]},
+      {"en": "Qualification", "id": "Kualifikasi", "tasks": [
+        ["Qualify rooms and equipment", "Kualifikasi ruang dan peralatan", 30, "FAC", "Qualification records", "Catatan kualifikasi", false],
+        ["Validate process with batches", "Validasi proses dengan batch", 25, "QA", "Validation report", "Laporan validasi", false]
+      ]},
+      {"en": "Registration", "id": "Registrasi", "tasks": [
+        ["Compile stability data", "Kompilasi data stabilitas", 40, "DAT", "Stability data", "Data stabilitas", false],
+        ["Submit and respond to authority", "Ajukan dan jawab otoritas", 60, "REG", "Approval", "Persetujuan", false]
+      ]}
+    ]
+  },
+  "clinical-operations": {
+    "name": {"en": "Clinical operations", "id": "Operasional klinis"},
+    "risks": [{"en": "Staff cannot cover the new workflow", "id": "Staf tidak cukup untuk alur baru"}],
+    "phases": [
+      {"en": "Baseline", "id": "Baseline", "tasks": [
+        ["Map patient flow", "Petakan alur pasien", 10, "CLN", "Flow map", "Peta alur", false],
+        ["Collect safety and wait data", "Kumpulkan data keselamatan dan antrean", 10, "DAT", "Baseline data", "Data baseline", true]
+      ]},
+      {"en": "Redesign", "id": "Desain ulang", "tasks": [
+        ["Design clinical pathway", "Rancang alur klinis", 15, "CLN", "Pathway", "Alur klinis", false],
+        ["Review safety and compliance", "Tinjau keselamatan dan kepatuhan", 8, "QA", "Safety review", "Tinjauan keselamatan", false]
+      ]},
+      {"en": "Rollout", "id": "Penerapan", "tasks": [
+        ["Pilot in one unit", "Uji di satu unit", 20, "CLN", "Pilot results", "Hasil uji coba", false],
+        ["Adopt and audit", "Terapkan dan audit", 20, "QA", "Audit results", "Hasil audit", false]
+      ]}
+    ]
+  },
+  "medical-research": {
+    "name": {"en": "Medical research", "id": "Riset medis"},
+    "risks": [{"en": "Participant recruitment is slow", "id": "Perekrutan subjek lambat"}],
+    "phases": [
+      {"en": "Protocol", "id": "Protokol", "tasks": [
+        ["Write protocol", "Tulis protokol", 20, "CLN", "Protocol", "Protokol", false],
+        ["Obtain ethics and regulatory approval", "Peroleh persetujuan etik dan regulator", 40, "REG", "Approvals", "Persetujuan", false]
+      ]},
+      {"en": "Setup", "id": "Persiapan", "tasks": [
+        ["Train site and set data capture", "Latih lokasi dan siapkan pencatatan data", 15, "DAT", "Data system", "Sistem data", false]
+      ]},
+      {"en": "Study", "id": "Penelitian", "tasks": [
+        ["Recruit and follow participants", "Rekrut dan ikuti subjek", 120, "CLN", "Study records", "Catatan studi", false],
+        ["Monitor data quality", "Pantau mutu data", 120, "QA", "Monitoring reports", "Laporan monitoring", true]
+      ]},
+      {"en": "Results", "id": "Hasil", "tasks": [
+        ["Lock data and analyse", "Kunci data dan analisis", 20, "DAT", "Analysis", "Analisis", false],
+        ["Report results", "Laporkan hasil", 20, "CLN", "Study report", "Laporan penelitian", false]
+      ]}
+    ]
+  }
+}

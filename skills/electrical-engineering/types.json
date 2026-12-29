@@ -1,0 +1,56 @@
+{
+  "electrical-installation": {
+    "name": {"en": "Electrical installation", "id": "Instalasi listrik"},
+    "risks": [{"en": "Design changes after cable is ordered", "id": "Desain berubah setelah kabel dipesan"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design circuits and load schedule", "Rancang sirkit dan jadwal beban", 12, "DES", "Design drawings", "Gambar desain", false],
+        ["Procure panels and cable", "Adakan panel dan kabel", 25, "PRO", "Materials", "Material", false]
+      ]},
+      {"en": "Installation", "id": "Instalasi", "tasks": [
+        ["Run containment and cable", "Pasang jalur dan tarik kabel", 20, "INS", "Cabling", "Pengabelan", false],
+        ["Fit panels and devices", "Pasang panel dan perangkat", 10, "INS", "Installed panels", "Panel terpasang", false]
+      ]},
+      {"en": "Testing", "id": "Pengujian", "tasks": [
+        ["Test insulation and protection", "Uji isolasi dan proteksi", 5, "TEC", "Test sheets", "Lembar uji", false],
+        ["Energise and certify", "Beri tegangan dan sertifikasi", 3, "PM", "Certificate", "Sertifikat", false]
+      ]}
+    ]
+  },
+  "power-distribution": {
+    "name": {"en": "Power distribution", "id": "Distribusi daya"},
+    "risks": [{"en": "Outage window is refused or shortened", "id": "Izin pemadaman ditolak atau dipersingkat"}],
+    "phases": [
+      {"en": "Studies", "id": "Studi", "tasks": [
+        ["Study load flow and fault level", "Studi aliran daya dan hubung singkat", 10, "DES", "System study", "Studi sistem", false],
+        ["Set protection coordination", "Atur koordinasi proteksi", 8, "TEC", "Protection settings", "Setelan proteksi", false]
+      ]},
+      {"en": "Equipment", "id": "Peralatan", "tasks": [
+        ["Order transformers and switchgear", "Pesan trafo dan switchgear", 60, "PRO", "Equipment", "Peralatan", false],
+        ["Install substation equipment", "Pasang peralatan gardu", 20, "INS", "Installed substation", "Gardu terpasang", false]
+      ]},
+      {"en": "Energisation", "id": "Pemberian tegangan", "tasks": [
+        ["Test and commission", "Uji dan komisioning", 10, "TEC", "Commissioning report", "Laporan komisioning", false],
+        ["Switch over under permit", "Alihkan dengan izin kerja", 2, "PM", "Switching record", "Catatan manuver", false]
+      ]}
+    ]
+  },
+  "electrical-infrastructure": {
+    "name": {"en": "Electrical infrastructure", "id": "Infrastruktur kelistrikan"},
+    "risks": [{"en": "Right of way is not granted in time", "id": "Izin jalur tidak terbit tepat waktu"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Survey route and loads", "Survei jalur dan beban", 15, "DES", "Route study", "Studi jalur", false],
+        ["Obtain right of way and permits", "Urus jalur dan izin", 40, "PM", "Permits", "Izin", false]
+      ]},
+      {"en": "Build", "id": "Pembangunan", "tasks": [
+        ["Procure towers, cable and gear", "Adakan tower, kabel dan peralatan", 60, "PRO", "Materials", "Material", false],
+        ["Build lines and substations", "Bangun jaringan dan gardu", 60, "INS", "Network assets", "Aset jaringan", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Test network", "Uji jaringan", 10, "TEC", "Test report", "Laporan uji", false],
+        ["Energise and hand over", "Beri tegangan dan serahkan", 5, "TEC", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  }
+}

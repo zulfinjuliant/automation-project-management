@@ -1,0 +1,74 @@
+{
+  "business-strategy": {
+    "name": {"en": "Business strategy", "id": "Strategi bisnis"},
+    "risks": [{"en": "Leadership does not agree on priorities", "id": "Pimpinan tidak sepakat soal prioritas"}],
+    "phases": [
+      {"en": "Diagnosis", "id": "Diagnosis", "tasks": [
+        ["Review market and competitors", "Tinjau pasar dan pesaing", 10, "STR", "Market review", "Tinjauan pasar", false],
+        ["Build financial baseline", "Susun baseline keuangan", 8, "FIN", "Baseline figures", "Angka baseline", true]
+      ]},
+      {"en": "Choices", "id": "Pilihan strategi", "tasks": [
+        ["Develop strategic options", "Susun opsi strategi", 10, "STR", "Option paper", "Dokumen opsi", false],
+        ["Select priorities with leadership", "Tetapkan prioritas bersama pimpinan", 3, "PM", "Decision record", "Catatan keputusan", false]
+      ]},
+      {"en": "Deployment", "id": "Penerapan", "tasks": [
+        ["Cascade targets and initiatives", "Turunkan target dan inisiatif", 8, "OPS", "Initiative plan", "Rencana inisiatif", false],
+        ["Set review cadence and scorecard", "Tetapkan jadwal tinjauan dan scorecard", 4, "PM", "Scorecard", "Scorecard", false]
+      ]}
+    ]
+  },
+  "business-operations": {
+    "name": {"en": "Business operations", "id": "Operasional bisnis"},
+    "risks": [{"en": "Daily work leaves no time for the change", "id": "Pekerjaan harian menyita waktu perubahan"}],
+    "phases": [
+      {"en": "Current operation", "id": "Operasi saat ini", "tasks": [
+        ["Map core processes", "Petakan proses inti", 10, "OPS", "Process map", "Peta proses", false],
+        ["Measure cost and service levels", "Ukur biaya dan tingkat layanan", 8, "FIN", "Performance baseline", "Baseline kinerja", true]
+      ]},
+      {"en": "Redesign", "id": "Desain ulang", "tasks": [
+        ["Design improved processes", "Rancang proses yang lebih baik", 10, "OPS", "Target process", "Proses sasaran", false],
+        ["Agree service levels and owners", "Sepakati tingkat layanan dan pemilik", 4, "PM", "Service agreement", "Kesepakatan layanan", false]
+      ]},
+      {"en": "Transition", "id": "Transisi", "tasks": [
+        ["Pilot in one unit", "Uji coba di satu unit", 15, "OPS", "Pilot results", "Hasil uji coba", false],
+        ["Roll out and hand over", "Terapkan dan serahkan", 15, "OPS", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  },
+  "business-development": {
+    "name": {"en": "Business development", "id": "Pengembangan bisnis"},
+    "risks": [{"en": "The sales pipeline converts more slowly than assumed", "id": "Pipeline penjualan terkonversi lebih lambat dari asumsi"}],
+    "phases": [
+      {"en": "Opportunity", "id": "Peluang", "tasks": [
+        ["Size the target market", "Hitung ukuran pasar sasaran", 8, "STR", "Market sizing", "Estimasi pasar", false],
+        ["Build business case", "Susun kasus bisnis", 6, "FIN", "Business case", "Kasus bisnis", false]
+      ]},
+      {"en": "Offer", "id": "Penawaran", "tasks": [
+        ["Define offer and pricing", "Tetapkan penawaran dan harga", 8, "STR", "Offer and price list", "Penawaran dan daftar harga", false],
+        ["Prepare delivery capacity", "Siapkan kapasitas layanan", 12, "OPS", "Capacity plan", "Rencana kapasitas", true]
+      ]},
+      {"en": "Market entry", "id": "Masuk pasar", "tasks": [
+        ["Sign first partners or customers", "Dapatkan mitra atau pelanggan pertama", 25, "STR", "Signed agreements", "Perjanjian ditandatangani", false],
+        ["Review results against case", "Tinjau hasil terhadap kasus bisnis", 3, "PM", "Review record", "Catatan tinjauan", false]
+      ]}
+    ]
+  },
+  "corporate-planning": {
+    "name": {"en": "Corporate planning", "id": "Perencanaan korporat"},
+    "risks": [{"en": "Unit plans arrive late or do not add up", "id": "Rencana unit terlambat atau tidak selaras"}],
+    "phases": [
+      {"en": "Guidance", "id": "Arahan", "tasks": [
+        ["Issue planning assumptions", "Terbitkan asumsi perencanaan", 4, "FIN", "Planning guide", "Panduan perencanaan", false],
+        ["Confirm corporate targets", "Konfirmasi target korporat", 3, "PM", "Target letter", "Surat target", false]
+      ]},
+      {"en": "Unit plans", "id": "Rencana unit", "tasks": [
+        ["Collect unit plans", "Kumpulkan rencana unit", 15, "OPS", "Unit plans", "Rencana unit", false],
+        ["Consolidate budget", "Konsolidasi anggaran", 15, "FIN", "Consolidated budget", "Anggaran konsolidasi", true]
+      ]},
+      {"en": "Approval", "id": "Persetujuan", "tasks": [
+        ["Challenge and revise", "Uji dan revisi rencana", 8, "STR", "Revised plan", "Rencana revisi", false],
+        ["Submit corporate plan", "Ajukan rencana korporat", 3, "PM", "Corporate plan", "Rencana korporat", false]
+      ]}
+    ]
+  }
+}

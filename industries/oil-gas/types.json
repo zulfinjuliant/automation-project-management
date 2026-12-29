@@ -1,0 +1,99 @@
+{
+  "exploration": {
+    "name": {"en": "Oil and gas exploration", "id": "Eksplorasi migas"},
+    "risks": [{"en": "The prospect proves dry or uncommercial", "id": "Prospek ternyata kosong atau tidak komersial"}],
+    "phases": [
+      {"en": "Study", "id": "Studi", "tasks": [
+        ["Interpret existing data", "Interpretasikan data yang ada", 20, "GEO", "Prospect inventory", "Daftar prospek", false],
+        ["Acquire and process seismic", "Akuisisi dan olah seismik", 60, "GEO", "Seismic data", "Data seismik", false]
+      ]},
+      {"en": "Permitting", "id": "Perizinan", "tasks": [
+        ["Assess environment and safety", "Kaji lingkungan dan keselamatan", 30, "HSE", "Impact study", "Studi dampak", false],
+        ["Plan exploration well", "Rencanakan sumur eksplorasi", 25, "ENG", "Well plan", "Rencana sumur", true]
+      ]},
+      {"en": "Drilling", "id": "Pengeboran", "tasks": [
+        ["Drill and log the well", "Bor dan rekam sumur", 45, "CON", "Well logs", "Log sumur", false],
+        ["Evaluate result", "Evaluasi hasil", 15, "GEO", "Evaluation report", "Laporan evaluasi", false]
+      ]}
+    ]
+  },
+  "refinery": {
+    "name": {"en": "Refinery project", "id": "Proyek kilang"},
+    "risks": [{"en": "Shutdown window for tie-ins slips", "id": "Jadwal shutdown untuk penyambungan mundur"}],
+    "phases": [
+      {"en": "Define", "id": "Definisi", "tasks": [
+        ["Run front end engineering", "Susun rekayasa awal (FEED)", 60, "ENG", "FEED package", "Paket FEED", false],
+        ["Review process hazards", "Tinjau bahaya proses", 10, "HSE", "Hazard study", "Studi bahaya", false]
+      ]},
+      {"en": "Execute", "id": "Eksekusi", "tasks": [
+        ["Complete detail engineering", "Selesaikan rekayasa rinci", 60, "ENG", "Construction drawings", "Gambar konstruksi", false],
+        ["Procure long lead equipment", "Adakan peralatan lead time panjang", 90, "PRO", "Equipment", "Peralatan", true],
+        ["Construct and tie in", "Bangun dan sambungkan", 120, "CON", "Mechanical completion", "Penyelesaian mekanik", false]
+      ]},
+      {"en": "Start-up", "id": "Start-up", "tasks": [
+        ["Pre-commission and verify safety", "Pra-komisioning dan verifikasi keselamatan", 20, "HSE", "Start-up safety review", "Tinjauan keselamatan start-up", false],
+        ["Start up and performance test", "Start-up dan uji kinerja", 15, "ENG", "Performance report", "Laporan kinerja", false]
+      ]}
+    ]
+  },
+  "drilling": {
+    "name": {"en": "Drilling campaign", "id": "Kampanye pengeboran"},
+    "risks": [{"en": "Well control event or stuck pipe", "id": "Kejadian kendali sumur atau pipa terjepit"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Design wells", "Rancang sumur", 25, "ENG", "Well design", "Desain sumur", false],
+        ["Contract rig and services", "Kontrak rig dan jasa", 30, "PRO", "Service contracts", "Kontrak jasa", false]
+      ]},
+      {"en": "Readiness", "id": "Kesiapan", "tasks": [
+        ["Prepare pads and access", "Siapkan lokasi bor dan akses", 20, "CON", "Drill pads", "Lokasi bor", false],
+        ["Verify rig safety", "Verifikasi keselamatan rig", 5, "HSE", "Rig acceptance", "Penerimaan rig", false]
+      ]},
+      {"en": "Operations", "id": "Operasi", "tasks": [
+        ["Drill and case wells", "Bor dan pasang casing", 60, "CON", "Drilled wells", "Sumur terbor", false],
+        ["Complete and hand over wells", "Komplesi dan serahkan sumur", 15, "ENG", "Completion reports", "Laporan komplesi", false]
+      ]}
+    ]
+  },
+  "pipeline": {
+    "name": {"en": "Pipeline project", "id": "Proyek pipa"},
+    "risks": [{"en": "Land access along the route is disputed", "id": "Akses lahan di sepanjang jalur disengketakan"}],
+    "phases": [
+      {"en": "Route", "id": "Jalur", "tasks": [
+        ["Select and survey route", "Pilih dan survei jalur", 30, "ENG", "Route survey", "Survei jalur", false],
+        ["Secure land and permits", "Amankan lahan dan izin", 60, "PM", "Permits", "Izin", false]
+      ]},
+      {"en": "Engineering and supply", "id": "Rekayasa dan pasokan", "tasks": [
+        ["Design pipeline and stations", "Rancang pipa dan stasiun", 40, "ENG", "Design package", "Paket desain", false],
+        ["Procure line pipe and valves", "Adakan pipa dan katup", 60, "PRO", "Materials", "Material", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Weld, coat, lay and backfill", "Las, lapisi, gelar dan timbun", 90, "CON", "Installed pipeline", "Pipa terpasang", false],
+        ["Inspect welds", "Inspeksi las", 90, "HSE", "Inspection records", "Catatan inspeksi", true]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Hydrotest and commission", "Uji hidrostatik dan komisioning", 20, "CON", "Test certificates", "Sertifikat uji", false]
+      ]}
+    ]
+  },
+  "petrochemical": {
+    "name": {"en": "Petrochemical plant", "id": "Pabrik petrokimia"},
+    "risks": [{"en": "Licensor data arrives late", "id": "Data lisensor terlambat"}],
+    "phases": [
+      {"en": "Selection", "id": "Pemilihan", "tasks": [
+        ["Select technology licensor", "Pilih lisensor teknologi", 30, "ENG", "Licence agreement", "Perjanjian lisensi", false],
+        ["Study market and feedstock", "Studi pasar dan bahan baku", 30, "PM", "Feasibility study", "Studi kelayakan", true]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Develop front end design", "Kembangkan desain awal", 60, "ENG", "FEED package", "Paket FEED", false],
+        ["Obtain environmental approval", "Peroleh persetujuan lingkungan", 60, "HSE", "Approval", "Persetujuan", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Procure equipment and modules", "Adakan peralatan dan modul", 120, "PRO", "Equipment", "Peralatan", false],
+        ["Erect plant", "Bangun pabrik", 150, "CON", "Mechanical completion", "Penyelesaian mekanik", false]
+      ]},
+      {"en": "Start-up", "id": "Start-up", "tasks": [
+        ["Commission and test performance", "Komisioning dan uji kinerja", 30, "ENG", "Performance test", "Uji kinerja", false]
+      ]}
+    ]
+  }
+}

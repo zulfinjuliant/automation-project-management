@@ -1,0 +1,75 @@
+{
+  "hotel-management": {
+    "name": {"en": "Hotel management", "id": "Manajemen hotel"},
+    "risks": [{"en": "Occupancy is below forecast", "id": "Okupansi di bawah prakiraan"}],
+    "phases": [
+      {"en": "Review", "id": "Tinjauan", "tasks": [
+        ["Assess guest experience and costs", "Nilai pengalaman tamu dan biaya", 10, "GM", "Assessment", "Kajian", false],
+        ["Analyse rates and channels", "Analisis tarif dan kanal", 8, "SAL", "Revenue review", "Tinjauan pendapatan", false]
+      ]},
+      {"en": "Improve", "id": "Perbaikan", "tasks": [
+        ["Revise service standards", "Perbarui standar layanan", 10, "HSK", "Service standards", "Standar layanan", false],
+        ["Revise menus and outlets", "Perbarui menu dan gerai", 10, "FNB", "Outlet plan", "Rencana gerai", true]
+      ]},
+      {"en": "Deliver", "id": "Pelaksanaan", "tasks": [
+        ["Train teams", "Latih tim", 10, "GM", "Training record", "Catatan pelatihan", false],
+        ["Track guest scores", "Pantau skor tamu", 30, "PM", "Score report", "Laporan skor", false]
+      ]}
+    ]
+  },
+  "tourism-development": {
+    "name": {"en": "Tourism development", "id": "Pengembangan pariwisata"},
+    "risks": [{"en": "Community does not support the destination plan", "id": "Masyarakat tidak mendukung rencana destinasi"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Map attractions and demand", "Petakan daya tarik dan permintaan", 20, "SAL", "Destination study", "Studi destinasi", false],
+        ["Consult community and authority", "Konsultasi masyarakat dan pemerintah", 15, "PM", "Consultation record", "Catatan konsultasi", false]
+      ]},
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Design visitor experience", "Rancang pengalaman wisatawan", 15, "GM", "Destination plan", "Rencana destinasi", false],
+        ["Plan culinary and lodging offer", "Rencanakan kuliner dan akomodasi", 15, "FNB", "Offer plan", "Rencana layanan", true]
+      ]},
+      {"en": "Launch", "id": "Peluncuran", "tasks": [
+        ["Develop facilities and train hosts", "Bangun fasilitas dan latih pelaku", 45, "GM", "Ready destination", "Destinasi siap", false],
+        ["Promote and open", "Promosikan dan buka", 20, "SAL", "Campaign results", "Hasil promosi", false]
+      ]}
+    ]
+  },
+  "travel-operations": {
+    "name": {"en": "Travel operations", "id": "Operasional perjalanan"},
+    "risks": [{"en": "A supplier cancels close to departure", "id": "Pemasok membatalkan menjelang keberangkatan"}],
+    "phases": [
+      {"en": "Product", "id": "Produk", "tasks": [
+        ["Design itinerary and price", "Susun itinerary dan harga", 8, "PM", "Itinerary", "Itinerary", false],
+        ["Contract transport and hotels", "Kontrak transportasi dan hotel", 15, "GM", "Supplier contracts", "Kontrak pemasok", false]
+      ]},
+      {"en": "Sales", "id": "Penjualan", "tasks": [
+        ["Sell and collect bookings", "Jual dan terima pemesanan", 30, "SAL", "Bookings", "Pemesanan", false],
+        ["Confirm documents and insurance", "Pastikan dokumen dan asuransi", 8, "PM", "Traveller file", "Berkas peserta", false]
+      ]},
+      {"en": "Operate", "id": "Operasi", "tasks": [
+        ["Run the tour", "Jalankan perjalanan", 10, "GM", "Trip report", "Laporan perjalanan", false],
+        ["Settle and review feedback", "Selesaikan tagihan dan tinjau masukan", 5, "SAL", "Settlement and feedback", "Penyelesaian dan masukan", false]
+      ]}
+    ]
+  },
+  "resort": {
+    "name": {"en": "Resort project", "id": "Proyek resor"},
+    "risks": [{"en": "Utilities at a remote site are late", "id": "Utilitas di lokasi terpencil terlambat"}],
+    "phases": [
+      {"en": "Concept", "id": "Konsep", "tasks": [
+        ["Test market and feasibility", "Uji pasar dan kelayakan", 25, "SAL", "Feasibility study", "Studi kelayakan", false],
+        ["Appoint operator and design", "Tunjuk operator dan desainer", 20, "PM", "Appointments", "Penunjukan", false]
+      ]},
+      {"en": "Build", "id": "Pembangunan", "tasks": [
+        ["Design and build resort", "Rancang dan bangun resor", 200, "PM", "Completed property", "Properti selesai", false],
+        ["Recruit and train staff", "Rekrut dan latih staf", 60, "GM", "Trained staff", "Staf terlatih", true]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Fit rooms and outlets", "Lengkapi kamar dan gerai", 25, "HSK", "Ready rooms", "Kamar siap", false],
+        ["Run soft opening", "Jalankan soft opening", 20, "FNB", "Soft opening results", "Hasil soft opening", true],
+        ["Launch sales and open", "Luncurkan penjualan dan buka", 15, "SAL", "Opening record", "Catatan pembukaan", false]
+      ]}
+    ]
+  }
+}

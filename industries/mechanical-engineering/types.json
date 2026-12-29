@@ -1,0 +1,74 @@
+{
+  "machinery": {
+    "name": {"en": "Machinery project", "id": "Proyek permesinan"},
+    "risks": [{"en": "Long lead components arrive late", "id": "Komponen dengan waktu pesan panjang terlambat"}],
+    "phases": [
+      {"en": "Specification", "id": "Spesifikasi", "tasks": [
+        ["Define duty and performance", "Tetapkan beban kerja dan kinerja", 8, "DES", "Specification", "Spesifikasi", false],
+        ["Evaluate suppliers", "Evaluasi pemasok", 10, "PRO", "Supplier selection", "Pilihan pemasok", false]
+      ]},
+      {"en": "Manufacture", "id": "Manufaktur", "tasks": [
+        ["Approve drawings", "Setujui gambar", 8, "DES", "Approved drawings", "Gambar disetujui", false],
+        ["Manufacture and test at works", "Buat dan uji di pabrik", 40, "PRO", "Factory test report", "Laporan uji pabrik", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Install and align", "Pasang dan selaraskan", 10, "TEC", "Installed machine", "Mesin terpasang", false],
+        ["Commission and accept", "Komisioning dan terima", 5, "QC", "Acceptance record", "Berita acara penerimaan", false]
+      ]}
+    ]
+  },
+  "mechanical-systems": {
+    "name": {"en": "Mechanical systems", "id": "Sistem mekanikal"},
+    "risks": [{"en": "System does not meet capacity when balanced", "id": "Kapasitas sistem tidak tercapai saat penyeimbangan"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Calculate loads and design system", "Hitung beban dan rancang sistem", 15, "DES", "System design", "Desain sistem", false],
+        ["Procure equipment", "Adakan peralatan", 25, "PRO", "Equipment", "Peralatan", false]
+      ]},
+      {"en": "Installation", "id": "Instalasi", "tasks": [
+        ["Install piping and ducting", "Pasang pipa dan ducting", 20, "TEC", "Installed distribution", "Distribusi terpasang", false],
+        ["Inspect and pressure test", "Periksa dan uji tekan", 5, "QC", "Test certificates", "Sertifikat uji", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Balance and commission", "Seimbangkan dan komisioning", 8, "TEC", "Commissioning report", "Laporan komisioning", false],
+        ["Hand over with manuals", "Serahkan beserta manual", 3, "PM", "Handover pack", "Paket serah terima", false]
+      ]}
+    ]
+  },
+  "equipment-installation": {
+    "name": {"en": "Equipment installation", "id": "Instalasi peralatan"},
+    "risks": [{"en": "Site is not ready when equipment arrives", "id": "Lokasi belum siap saat peralatan tiba"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Plan lifting and layout", "Rencanakan pengangkatan dan tata letak", 8, "DES", "Lift and layout plan", "Rencana angkat dan tata letak", false],
+        ["Order equipment", "Pesan peralatan", 30, "PRO", "Purchase order", "Pesanan pembelian", true]
+      ]},
+      {"en": "Installation", "id": "Instalasi", "tasks": [
+        ["Prepare foundations", "Siapkan dudukan", 10, "TEC", "Foundations", "Dudukan", false],
+        ["Set and connect equipment", "Tempatkan dan hubungkan peralatan", 10, "TEC", "Installed equipment", "Peralatan terpasang", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Check alignment and safety", "Periksa kelurusan dan keselamatan", 3, "QC", "Check sheets", "Lembar periksa", false],
+        ["Run test and hand over", "Uji jalan dan serahkan", 5, "TEC", "Run test record", "Catatan uji jalan", false]
+      ]}
+    ]
+  },
+  "maintenance": {
+    "name": {"en": "Maintenance shutdown", "id": "Proyek pemeliharaan"},
+    "risks": [{"en": "Inspection finds extra work during the stoppage", "id": "Inspeksi menemukan pekerjaan tambahan saat berhenti"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Define work scope and job cards", "Tetapkan lingkup kerja dan job card", 10, "DES", "Work packages", "Paket pekerjaan", false],
+        ["Secure spares and contractors", "Amankan suku cadang dan kontraktor", 20, "PRO", "Spares list", "Daftar suku cadang", false]
+      ]},
+      {"en": "Execution", "id": "Pelaksanaan", "tasks": [
+        ["Isolate equipment", "Isolasi peralatan", 1, "TEC", "Isolation certificate", "Sertifikat isolasi", false],
+        ["Overhaul and repair", "Overhaul dan perbaikan", 10, "TEC", "Completed job cards", "Job card selesai", false]
+      ]},
+      {"en": "Restart", "id": "Penyalaan kembali", "tasks": [
+        ["Inspect quality", "Periksa mutu", 2, "QC", "Inspection record", "Catatan inspeksi", false],
+        ["Restart and review", "Nyalakan dan tinjau", 2, "PM", "Review report", "Laporan tinjauan", false]
+      ]}
+    ]
+  }
+}

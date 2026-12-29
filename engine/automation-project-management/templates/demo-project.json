@@ -1,0 +1,1219 @@
+{
+  "schema_version": "1.0",
+  "project": {
+    "id": "BLD-2027-001",
+    "name": "Three-storey office building",
+    "start_date": "2027-01-04",
+    "version": 1,
+    "language": "en",
+    "industry": "construction",
+    "methodology": "Waterfall with phase gates",
+    "data_label": "DEMO DATA - all dates, people, costs and progress are simulated. Not results from a real project.",
+    "type": "Building construction",
+    "sponsor": "DEMO Sponsor (Property Director)",
+    "manager": "Project Manager",
+    "end_date": "2027-07-16",
+    "status_date": "2027-04-09",
+    "currency": "USD",
+    "progress_weighting": "budget",
+    "risk_config": {
+      "scale": 5,
+      "high": 10,
+      "critical": 17
+    },
+    "business_case": "DEMO: replace two rented floors with an owned office for 180 staff.",
+    "objectives": [
+      "Hand over a three-storey office building for 180 staff",
+      "Zero lost-time injuries",
+      "Finish within the approved budget including contingency"
+    ],
+    "scope": [
+      "Substructure and foundations",
+      "Structural frame, envelope and roof",
+      "Mechanical and electrical installation",
+      "Interior finishes",
+      "Testing, commissioning and handover"
+    ],
+    "out_of_scope": [
+      "Loose furniture",
+      "Land purchase"
+    ],
+    "requirements": [
+      "Work follows the approved drawings",
+      "Each phase passes inspection before the next"
+    ],
+    "constraints": [
+      "Occupancy needed in July 2027",
+      "Budget including contingency is fixed"
+    ],
+    "success_criteria": [
+      "Occupancy certificate issued",
+      "Snag list closed"
+    ],
+    "approvals": [
+      "Charter and baseline: Sponsor",
+      "Scope, schedule or budget change: Steering Committee"
+    ]
+  },
+  "calendar": {
+    "working_days": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "holidays": [
+      "2027-03-11",
+      "2027-05-13"
+    ]
+  },
+  "resources": [
+    {
+      "id": "PM",
+      "name": "Project Manager",
+      "role": "Project Manager",
+      "capacity_pct": 100,
+      "department": "Project Manager"
+    },
+    {
+      "id": "ENG",
+      "name": "Site Engineer",
+      "role": "Site Engineer",
+      "capacity_pct": 100,
+      "department": "Site Engineer"
+    },
+    {
+      "id": "PRO",
+      "name": "Procurement",
+      "role": "Procurement",
+      "capacity_pct": 100,
+      "department": "Procurement"
+    },
+    {
+      "id": "STR",
+      "name": "Structure Crew",
+      "role": "Structure Crew",
+      "capacity_pct": 200,
+      "department": "Structure Crew"
+    },
+    {
+      "id": "MEP",
+      "name": "MEP Contractor",
+      "role": "MEP Contractor",
+      "capacity_pct": 200,
+      "department": "MEP Contractor"
+    },
+    {
+      "id": "FIN",
+      "name": "Finishing Crew",
+      "role": "Finishing Crew",
+      "capacity_pct": 200,
+      "department": "Finishing Crew"
+    },
+    {
+      "id": "QS",
+      "name": "Quality and Safety",
+      "role": "Quality and Safety",
+      "capacity_pct": 100,
+      "department": "Quality and Safety"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "type": "summary",
+      "name": "Preconstruction",
+      "origin": "demo"
+    },
+    {
+      "id": "1.0",
+      "parent": "1",
+      "type": "milestone",
+      "name": "Project start",
+      "description": "Project start",
+      "deliverable": "Project start",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "actual_start": "2027-01-04",
+      "actual_finish": "2027-01-04"
+    },
+    {
+      "id": "1.1",
+      "parent": "1",
+      "type": "task",
+      "name": "Finalise drawings and permits",
+      "description": "Finalise drawings and permits",
+      "deliverable": "Permit and drawings",
+      "acceptance_criteria": "Permit and drawings reviewed and accepted by the accountable owner",
+      "owner": "ENG",
+      "duration": 15,
+      "predecessors": [
+        {
+          "id": "1.0",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "ENG",
+          "allocation": 100
+        }
+      ],
+      "budget": 60000,
+      "actual_start": "2027-01-04",
+      "actual_finish": "2027-01-22",
+      "actual_cost": 63000
+    },
+    {
+      "id": "1.2",
+      "parent": "1",
+      "type": "task",
+      "name": "Tender long lead materials",
+      "description": "Tender long lead materials",
+      "deliverable": "Purchase orders",
+      "acceptance_criteria": "Purchase orders reviewed and accepted by the accountable owner",
+      "owner": "PRO",
+      "duration": 12,
+      "predecessors": [
+        {
+          "id": "1.0",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PRO",
+          "allocation": 100
+        }
+      ],
+      "budget": 45000,
+      "actual_start": "2027-01-04",
+      "actual_finish": "2027-01-19",
+      "actual_cost": 45000
+    },
+    {
+      "id": "1.3",
+      "parent": "1",
+      "type": "task",
+      "name": "Mobilise site",
+      "description": "Mobilise site",
+      "deliverable": "Site setup",
+      "acceptance_criteria": "Site setup reviewed and accepted by the accountable owner",
+      "owner": "ENG",
+      "duration": 5,
+      "predecessors": [
+        {
+          "id": "1.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "ENG",
+          "allocation": 100
+        }
+      ],
+      "budget": 40000,
+      "actual_start": "2027-01-25",
+      "actual_finish": "2027-01-29",
+      "actual_cost": 44000
+    },
+    {
+      "id": "1.4",
+      "parent": "1",
+      "type": "milestone",
+      "name": "Preconstruction complete",
+      "description": "Preconstruction complete",
+      "deliverable": "Preconstruction complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "1.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "1.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "1.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "actual_start": "2027-01-29",
+      "actual_finish": "2027-01-29"
+    },
+    {
+      "id": "2",
+      "type": "summary",
+      "name": "Substructure",
+      "origin": "demo"
+    },
+    {
+      "id": "2.1",
+      "parent": "2",
+      "type": "task",
+      "name": "Excavate and place foundations",
+      "description": "Excavate and place foundations",
+      "deliverable": "Foundations",
+      "acceptance_criteria": "Foundations reviewed and accepted by the accountable owner",
+      "owner": "STR",
+      "duration": 20,
+      "predecessors": [
+        {
+          "id": "1.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "STR",
+          "allocation": 100
+        }
+      ],
+      "budget": 380000,
+      "actual_start": "2027-02-01",
+      "actual_finish": "2027-03-08",
+      "actual_cost": 414200
+    },
+    {
+      "id": "2.2",
+      "parent": "2",
+      "type": "task",
+      "name": "Inspect foundations",
+      "description": "Inspect foundations",
+      "deliverable": "Inspection record",
+      "acceptance_criteria": "Inspection record reviewed and accepted by the accountable owner",
+      "owner": "QS",
+      "duration": 2,
+      "predecessors": [
+        {
+          "id": "2.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "QS",
+          "allocation": 100
+        }
+      ],
+      "budget": 8000,
+      "actual_start": "2027-03-01",
+      "actual_finish": "2027-03-10",
+      "actual_cost": 8000
+    },
+    {
+      "id": "2.3",
+      "parent": "2",
+      "type": "milestone",
+      "name": "Substructure complete",
+      "description": "Substructure complete",
+      "deliverable": "Substructure complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "2.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "2.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Completed",
+      "progress": 100,
+      "origin": "demo",
+      "actual_start": "2027-03-02",
+      "actual_finish": "2027-03-10"
+    },
+    {
+      "id": "3",
+      "type": "summary",
+      "name": "Superstructure",
+      "origin": "demo"
+    },
+    {
+      "id": "3.1",
+      "parent": "3",
+      "type": "task",
+      "name": "Erect frame and slabs",
+      "description": "Erect frame and slabs",
+      "deliverable": "Structural frame",
+      "acceptance_criteria": "Structural frame reviewed and accepted by the accountable owner",
+      "owner": "STR",
+      "duration": 35,
+      "predecessors": [
+        {
+          "id": "2.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "In Progress",
+      "progress": 65,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "STR",
+          "allocation": 100
+        },
+        {
+          "resource": "ENG",
+          "allocation": 40
+        }
+      ],
+      "budget": 720000,
+      "actual_start": "2027-03-03",
+      "actual_cost": 515000
+    },
+    {
+      "id": "3.2",
+      "parent": "3",
+      "type": "task",
+      "name": "Build envelope and roof",
+      "description": "Build envelope and roof",
+      "deliverable": "Weathertight shell",
+      "acceptance_criteria": "Weathertight shell reviewed and accepted by the accountable owner",
+      "owner": "STR",
+      "duration": 20,
+      "predecessors": [
+        {
+          "id": "3.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "STR",
+          "allocation": 100
+        }
+      ],
+      "budget": 410000
+    },
+    {
+      "id": "3.3",
+      "parent": "3",
+      "type": "task",
+      "name": "Fabricate facade panels",
+      "description": "Fabricate facade panels",
+      "deliverable": "Facade panels",
+      "acceptance_criteria": "Facade panels accepted",
+      "owner": "PRO",
+      "duration": 40,
+      "predecessors": [
+        {
+          "id": "1.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Blocked",
+      "progress": 45,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "PRO",
+          "allocation": 100
+        }
+      ],
+      "budget": 260000,
+      "actual_start": "2027-01-20",
+      "actual_cost": 131000,
+      "blocker": "DEMO: facade shop drawings not yet approved (ISS-001)."
+    },
+    {
+      "id": "3.4",
+      "parent": "3",
+      "type": "task",
+      "name": "External drainage and utilities",
+      "description": "External drainage and utilities",
+      "deliverable": "Drainage and connections",
+      "acceptance_criteria": "Drainage and connections accepted",
+      "owner": "ENG",
+      "duration": 25,
+      "predecessors": [
+        {
+          "id": "2.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "In Progress",
+      "progress": 70,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "ENG",
+          "allocation": 100
+        }
+      ],
+      "budget": 120000,
+      "actual_start": "2027-03-03",
+      "actual_cost": 92000
+    },
+    {
+      "id": "3.5",
+      "parent": "3",
+      "type": "milestone",
+      "name": "Superstructure complete",
+      "description": "Superstructure complete",
+      "deliverable": "Superstructure complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "3.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "3.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "3.3",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "3.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo"
+    },
+    {
+      "id": "4",
+      "type": "summary",
+      "name": "Fit-out",
+      "origin": "demo"
+    },
+    {
+      "id": "4.1",
+      "parent": "4",
+      "type": "task",
+      "name": "Install mechanical and electrical",
+      "description": "Install mechanical and electrical",
+      "deliverable": "MEP installation",
+      "acceptance_criteria": "MEP installation reviewed and accepted by the accountable owner",
+      "owner": "MEP",
+      "duration": 25,
+      "predecessors": [
+        {
+          "id": "3.5",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "MEP",
+          "allocation": 150
+        }
+      ],
+      "budget": 520000
+    },
+    {
+      "id": "4.2",
+      "parent": "4",
+      "type": "task",
+      "name": "Interior finishes",
+      "description": "Interior finishes",
+      "deliverable": "Finished areas",
+      "acceptance_criteria": "Finished areas reviewed and accepted by the accountable owner",
+      "owner": "FIN",
+      "duration": 25,
+      "predecessors": [
+        {
+          "id": "3.5",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "FIN",
+          "allocation": 100
+        }
+      ],
+      "budget": 340000
+    },
+    {
+      "id": "4.3",
+      "parent": "4",
+      "type": "task",
+      "name": "Fix facade panels",
+      "description": "Fix facade panels",
+      "deliverable": "Facade fixed",
+      "acceptance_criteria": "Facade fixed accepted",
+      "owner": "STR",
+      "duration": 20,
+      "predecessors": [
+        {
+          "id": "3.5",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "STR",
+          "allocation": 100
+        }
+      ],
+      "budget": 90000
+    },
+    {
+      "id": "4.4",
+      "parent": "4",
+      "type": "milestone",
+      "name": "Fit-out complete",
+      "description": "Fit-out complete",
+      "deliverable": "Fit-out complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "4.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "4.2",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "4.3",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo"
+    },
+    {
+      "id": "5",
+      "type": "summary",
+      "name": "Handover",
+      "origin": "demo"
+    },
+    {
+      "id": "5.1",
+      "parent": "5",
+      "type": "task",
+      "name": "Test, snag and commission",
+      "description": "Test, snag and commission",
+      "deliverable": "Test certificates",
+      "acceptance_criteria": "Test certificates reviewed and accepted by the accountable owner",
+      "owner": "MEP",
+      "duration": 10,
+      "predecessors": [
+        {
+          "id": "4.4",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "MEP",
+          "allocation": 150
+        }
+      ],
+      "budget": 70000
+    },
+    {
+      "id": "5.2",
+      "parent": "5",
+      "type": "task",
+      "name": "Final inspection and handover",
+      "description": "Final inspection and handover",
+      "deliverable": "Handover record",
+      "acceptance_criteria": "Handover record reviewed and accepted by the accountable owner",
+      "owner": "QS",
+      "duration": 5,
+      "predecessors": [
+        {
+          "id": "5.1",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "Medium",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo",
+      "assignments": [
+        {
+          "resource": "QS",
+          "allocation": 100
+        }
+      ],
+      "budget": 25000
+    },
+    {
+      "id": "5.3",
+      "parent": "5",
+      "type": "milestone",
+      "name": "Handover complete",
+      "description": "Handover complete",
+      "deliverable": "Handover complete",
+      "acceptance_criteria": "Gate evidence reviewed and recorded",
+      "owner": "PM",
+      "duration": 0,
+      "predecessors": [
+        {
+          "id": "5.1",
+          "type": "FS",
+          "lag": 0
+        },
+        {
+          "id": "5.2",
+          "type": "FS",
+          "lag": 0
+        }
+      ],
+      "priority": "High",
+      "status": "Not Started",
+      "progress": 0,
+      "origin": "demo"
+    }
+  ],
+  "milestone_sequence": [
+    "1.4",
+    "2.3",
+    "3.5",
+    "4.4",
+    "5.3"
+  ],
+  "raci": {
+    "1.0": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "1.1": {
+      "ENG": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "1.2": {
+      "PRO": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "1.3": {
+      "ENG": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "1.4": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "2.1": {
+      "STR": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "2.2": {
+      "QS": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "2.3": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "3.1": {
+      "STR": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "3.2": {
+      "STR": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "4.1": {
+      "MEP": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "4.2": {
+      "FIN": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "5.1": {
+      "MEP": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "5.2": {
+      "QS": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "5.3": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "3.5": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "4.4": {
+      "PM": "RA",
+      "SPONSOR": "I"
+    },
+    "3.3": {
+      "PRO": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "3.4": {
+      "ENG": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    },
+    "4.3": {
+      "STR": "R",
+      "PM": "A",
+      "SPONSOR": "I"
+    }
+  },
+  "assumptions": [
+    {
+      "id": "ASM-001",
+      "description": "DEMO: ground conditions match the soil report",
+      "owner": "ENG",
+      "due_date": "2027-03-01",
+      "status": "Closed"
+    }
+  ],
+  "risks": [
+    {
+      "id": "RSK-001",
+      "description": "Facade panel delivery slips",
+      "category": "Procurement",
+      "probability": 4,
+      "impact": 5,
+      "owner": "PRO",
+      "mitigation": "Weekly factory visit",
+      "contingency": "Temporary weather screen",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-002",
+      "description": "Rainy season stops structural work",
+      "category": "External",
+      "probability": 5,
+      "impact": 4,
+      "owner": "STR",
+      "mitigation": "Plan pours around forecast",
+      "contingency": "Second shift in dry weeks",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-003",
+      "description": "Rework from drawing clashes",
+      "category": "Technical",
+      "probability": 3,
+      "impact": 4,
+      "owner": "ENG",
+      "mitigation": "Coordination review each fortnight",
+      "contingency": "Site instruction log",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-004",
+      "description": "Skilled crew shortage in fit-out",
+      "category": "Resource",
+      "probability": 3,
+      "impact": 4,
+      "owner": "PM",
+      "mitigation": "Book crews early",
+      "contingency": "Second subcontractor",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-005",
+      "description": "Steel price rise",
+      "category": "Cost",
+      "probability": 4,
+      "impact": 3,
+      "owner": "PRO",
+      "mitigation": "Fix price on remaining orders",
+      "contingency": "Use contingency",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-006",
+      "description": "Utility connection approval late",
+      "category": "External",
+      "probability": 3,
+      "impact": 3,
+      "owner": "ENG",
+      "mitigation": "Submit early and follow up",
+      "contingency": "Temporary supply",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-007",
+      "description": "Site accident",
+      "category": "Safety",
+      "probability": 2,
+      "impact": 5,
+      "owner": "QS",
+      "mitigation": "Daily toolbox talk",
+      "contingency": "Stop work and investigate",
+      "status": "Open"
+    },
+    {
+      "id": "RSK-008",
+      "description": "Neighbour complaint about noise",
+      "category": "External",
+      "probability": 3,
+      "impact": 2,
+      "owner": "PM",
+      "mitigation": "Agreed working hours",
+      "contingency": "Move noisy work",
+      "status": "Open"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-001",
+      "description": "DEMO: facade shop drawings not approved",
+      "severity": "Critical",
+      "impact": "Fabrication stopped",
+      "owner": "ENG",
+      "due_date": "2027-04-02",
+      "resolution_plan": "Design review with the facade supplier",
+      "status": "Open"
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "DEP-001",
+      "description": "DEMO: utility company approves connections",
+      "scope": "External",
+      "owner": "ENG",
+      "required_date": "2027-04-16",
+      "impact": "Drainage and utilities",
+      "status": "At Risk"
+    },
+    {
+      "id": "DEP-002",
+      "description": "DEMO: crane permit renewed",
+      "scope": "External",
+      "owner": "QS",
+      "required_date": "2027-04-20",
+      "impact": "Frame erection",
+      "status": "Open"
+    }
+  ],
+  "change_requests": [
+    {
+      "id": "CR-001",
+      "requestor": "DEMO Sponsor",
+      "description": "Add rooftop solar panels",
+      "justification": "Lower running cost",
+      "status": "Submitted",
+      "approval_owner": "Steering Committee",
+      "requested_date": "2027-04-05",
+      "budget_impact": 85000
+    }
+  ],
+  "facts": [],
+  "vendors": [
+    {
+      "id": "VND-001",
+      "name": "DEMO Facade Supplier",
+      "scope_of_supply": "Facade panels",
+      "deliveries": [
+        {
+          "item": "Facade panels",
+          "due": "2027-03-17",
+          "forecast": "2027-04-30",
+          "actual": null
+        }
+      ]
+    }
+  ],
+  "quality_checks": [
+    {
+      "id": "QC-001",
+      "deliverable": "Foundations",
+      "check": "Concrete strength test",
+      "result": "Pass"
+    }
+  ],
+  "audit_events": [
+    {
+      "id": "AUD-0001",
+      "at": "2026-12-29T08:19:51+00:00",
+      "by": "DEMO Sponsor",
+      "action": "baseline",
+      "detail": "Baseline v1 approved"
+    }
+  ],
+  "budget": {
+    "initial": 3338000,
+    "total": 3338000,
+    "contingency": 250000
+  },
+  "baseline": {
+    "version": 1,
+    "approved_by": "DEMO Sponsor",
+    "approved_on": "2026-12-18",
+    "change_request": null,
+    "tasks": {
+      "1.0": {
+        "start": "2027-01-04",
+        "finish": "2027-01-04",
+        "budget": null
+      },
+      "1.1": {
+        "start": "2027-01-04",
+        "finish": "2027-01-22",
+        "budget": 60000
+      },
+      "1.2": {
+        "start": "2027-01-04",
+        "finish": "2027-01-19",
+        "budget": 45000
+      },
+      "1.3": {
+        "start": "2027-01-25",
+        "finish": "2027-01-29",
+        "budget": 40000
+      },
+      "1.4": {
+        "start": "2027-01-29",
+        "finish": "2027-01-29",
+        "budget": null
+      },
+      "2.1": {
+        "start": "2027-02-01",
+        "finish": "2027-02-26",
+        "budget": 380000
+      },
+      "2.2": {
+        "start": "2027-03-01",
+        "finish": "2027-03-02",
+        "budget": 8000
+      },
+      "2.3": {
+        "start": "2027-03-02",
+        "finish": "2027-03-02",
+        "budget": null
+      },
+      "3.1": {
+        "start": "2027-03-03",
+        "finish": "2027-04-21",
+        "budget": 720000
+      },
+      "3.2": {
+        "start": "2027-04-22",
+        "finish": "2027-05-20",
+        "budget": 410000
+      },
+      "3.3": {
+        "start": "2027-01-20",
+        "finish": "2027-03-17",
+        "budget": 260000
+      },
+      "3.4": {
+        "start": "2027-03-03",
+        "finish": "2027-04-07",
+        "budget": 120000
+      },
+      "3.5": {
+        "start": "2027-05-20",
+        "finish": "2027-05-20",
+        "budget": null
+      },
+      "4.1": {
+        "start": "2027-05-21",
+        "finish": "2027-06-24",
+        "budget": 520000
+      },
+      "4.2": {
+        "start": "2027-05-21",
+        "finish": "2027-06-24",
+        "budget": 340000
+      },
+      "4.3": {
+        "start": "2027-05-21",
+        "finish": "2027-06-17",
+        "budget": 90000
+      },
+      "4.4": {
+        "start": "2027-06-24",
+        "finish": "2027-06-24",
+        "budget": null
+      },
+      "5.1": {
+        "start": "2027-06-25",
+        "finish": "2027-07-08",
+        "budget": 70000
+      },
+      "5.2": {
+        "start": "2027-07-09",
+        "finish": "2027-07-15",
+        "budget": 25000
+      },
+      "5.3": {
+        "start": "2027-07-15",
+        "finish": "2027-07-15",
+        "budget": null
+      }
+    },
+    "digest": "a88a0088e7d31269"
+  },
+  "stakeholders": [
+    {
+      "name": "DEMO Sponsor",
+      "role": "Sponsor",
+      "interest": "Occupancy date and budget"
+    },
+    {
+      "name": "DEMO Facility Manager",
+      "role": "User",
+      "interest": "Maintainable building"
+    }
+  ],
+  "communications": [
+    {
+      "audience": "Steering Committee",
+      "purpose": "Status and decisions",
+      "channel": "Meeting",
+      "frequency": "Monthly",
+      "owner": "PM",
+      "escalation": "Sponsor"
+    }
+  ],
+  "action_items": [
+    {
+      "id": "ACT-001",
+      "description": "Send revised facade drawings",
+      "owner": "ENG",
+      "due_date": "2027-04-06",
+      "status": "Open"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "SC-01",
+      "name": "Facade five weeks later",
+      "changes": [
+        {
+          "task": "3.3",
+          "add_calendar_days": 35
+        }
+      ]
+    },
+    {
+      "id": "SC-02",
+      "name": "Frame loses one week to rain",
+      "changes": [
+        {
+          "task": "3.1",
+          "add_working_days": 5
+        }
+      ]
+    },
+    {
+      "id": "SC-03",
+      "name": "Actual cost 12 percent over plan",
+      "actual_cost_over_planned_pct": 12
+    }
+  ]
+}

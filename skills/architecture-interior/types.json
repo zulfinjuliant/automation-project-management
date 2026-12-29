@@ -1,0 +1,74 @@
+{
+  "architectural-design": {
+    "name": {"en": "Architectural design", "id": "Desain arsitektur"},
+    "risks": [{"en": "Client changes the brief after concept", "id": "Klien mengubah brief setelah konsep"}],
+    "phases": [
+      {"en": "Brief", "id": "Brief", "tasks": [
+        ["Gather client requirements", "Gali kebutuhan klien", 8, "ARC", "Design brief", "Brief desain", false],
+        ["Study site and regulations", "Kaji lokasi dan peraturan", 8, "DRF", "Site study", "Studi lokasi", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Develop concept", "Kembangkan konsep", 15, "ARC", "Concept design", "Desain konsep", false],
+        ["Develop detailed design", "Kembangkan desain rinci", 25, "ARC", "Detailed design", "Desain rinci", false]
+      ]},
+      {"en": "Documentation", "id": "Dokumen", "tasks": [
+        ["Produce construction drawings", "Buat gambar kerja", 20, "DRF", "Construction drawings", "Gambar kerja", false],
+        ["Submit for permit", "Ajukan izin", 15, "PM", "Permit submission", "Pengajuan izin", false]
+      ]}
+    ]
+  },
+  "interior-fit-out": {
+    "name": {"en": "Interior fit-out", "id": "Proyek interior"},
+    "risks": [{"en": "Custom joinery is late", "id": "Furnitur custom terlambat"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Survey and take measurements", "Survei dan ukur", 3, "DRF", "Measured drawings", "Gambar ukur", false],
+        ["Design interior and select materials", "Desain interior dan pilih material", 15, "INT", "Design and material board", "Desain dan papan material", false]
+      ]},
+      {"en": "Procurement", "id": "Pengadaan", "tasks": [
+        ["Order furniture and finishes", "Pesan furnitur dan finishing", 20, "INT", "Purchase orders", "Pesanan pembelian", false],
+        ["Appoint contractor", "Tunjuk kontraktor", 8, "PM", "Contract", "Kontrak", true]
+      ]},
+      {"en": "Works", "id": "Pekerjaan", "tasks": [
+        ["Carry out fit-out", "Kerjakan fit-out", 30, "CON", "Fitted space", "Ruang terpasang", false],
+        ["Snag and hand over", "Perbaiki kekurangan dan serahkan", 5, "INT", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  },
+  "renovation": {
+    "name": {"en": "Renovation", "id": "Renovasi"},
+    "risks": [{"en": "Hidden defects appear once work is opened", "id": "Kerusakan tersembunyi muncul saat dibongkar"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Inspect existing condition", "Periksa kondisi eksisting", 5, "ARC", "Condition report", "Laporan kondisi", false],
+        ["Define renovation scope", "Tetapkan lingkup renovasi", 5, "PM", "Scope statement", "Pernyataan lingkup", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design and price changes", "Desain dan hitung biaya perubahan", 15, "ARC", "Drawings and estimate", "Gambar dan estimasi", false],
+        ["Obtain permits", "Urus izin", 15, "DRF", "Permits", "Izin", false]
+      ]},
+      {"en": "Works", "id": "Pekerjaan", "tasks": [
+        ["Strip out and make good", "Bongkar dan perbaiki dasar", 10, "CON", "Prepared space", "Ruang siap", false],
+        ["Build and finish", "Bangun dan finishing", 30, "CON", "Completed renovation", "Renovasi selesai", false]
+      ]}
+    ]
+  },
+  "space-planning": {
+    "name": {"en": "Space planning", "id": "Perencanaan ruang"},
+    "risks": [{"en": "Headcount figures change", "id": "Angka jumlah pegawai berubah"}],
+    "phases": [
+      {"en": "Research", "id": "Riset", "tasks": [
+        ["Measure current space use", "Ukur pemakaian ruang", 10, "INT", "Utilisation data", "Data pemakaian", false],
+        ["Interview departments", "Wawancarai departemen", 8, "PM", "Needs list", "Daftar kebutuhan", true]
+      ]},
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Draft layout options", "Susun opsi tata letak", 10, "ARC", "Layout options", "Opsi tata letak", false],
+        ["Agree preferred layout", "Sepakati tata letak terpilih", 4, "PM", "Approved layout", "Tata letak disetujui", false]
+      ]},
+      {"en": "Move", "id": "Perpindahan", "tasks": [
+        ["Prepare drawings and schedule", "Siapkan gambar dan jadwal pindah", 8, "DRF", "Move plan", "Rencana pindah", false],
+        ["Relocate and review", "Pindahkan dan tinjau", 10, "INT", "Review record", "Catatan tinjauan", false]
+      ]}
+    ]
+  }
+}

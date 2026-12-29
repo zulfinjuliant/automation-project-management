@@ -1,0 +1,87 @@
+{
+  "infrastructure": {
+    "name": {"en": "Infrastructure works", "id": "Pekerjaan infrastruktur"},
+    "risks": [{"en": "Buried utilities are not where records show", "id": "Utilitas bawah tanah tidak sesuai catatan"}],
+    "phases": [
+      {"en": "Investigation", "id": "Investigasi", "tasks": [
+        ["Survey corridor and utilities", "Survei koridor dan utilitas", 15, "SUR", "Survey drawings", "Gambar survei", false],
+        ["Investigate ground", "Selidiki tanah", 15, "GEO", "Ground report", "Laporan tanah", true]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design works", "Rancang pekerjaan", 30, "DES", "Detailed design", "Desain rinci", false],
+        ["Obtain approvals", "Peroleh persetujuan", 20, "PM", "Permits", "Izin", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Relocate utilities", "Relokasi utilitas", 20, "SUP", "Relocation record", "Catatan relokasi", false],
+        ["Build main works", "Bangun pekerjaan utama", 60, "SUP", "Completed works", "Pekerjaan selesai", false]
+      ]},
+      {"en": "Acceptance", "id": "Penerimaan", "tasks": [
+        ["Survey as-built", "Survei as-built", 8, "SUR", "As-built drawings", "Gambar as-built", false],
+        ["Accept and hand over", "Terima dan serahkan", 5, "PM", "Acceptance record", "Berita acara penerimaan", false]
+      ]}
+    ]
+  },
+  "roads": {
+    "name": {"en": "Road project", "id": "Proyek jalan"},
+    "risks": [{"en": "Land acquisition delays access", "id": "Pembebasan lahan menunda akses"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Survey alignment", "Survei trase", 15, "SUR", "Alignment survey", "Survei trase", false],
+        ["Test subgrade", "Uji tanah dasar", 10, "GEO", "Subgrade results", "Hasil uji tanah dasar", true],
+        ["Design pavement and drainage", "Rancang perkerasan dan drainase", 20, "DES", "Design drawings", "Gambar desain", false]
+      ]},
+      {"en": "Earthworks", "id": "Pekerjaan tanah", "tasks": [
+        ["Clear and form earthworks", "Bersihkan dan bentuk badan jalan", 30, "SUP", "Formation", "Badan jalan", false],
+        ["Build drainage and culverts", "Bangun drainase dan gorong-gorong", 20, "SUP", "Drainage", "Drainase", false]
+      ]},
+      {"en": "Pavement", "id": "Perkerasan", "tasks": [
+        ["Lay base and pavement", "Hampar pondasi dan perkerasan", 30, "SUP", "Pavement", "Perkerasan", false],
+        ["Install markings and safety furniture", "Pasang marka dan perlengkapan jalan", 8, "SUP", "Road furniture", "Perlengkapan jalan", false]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Test and audit road safety", "Uji dan audit keselamatan jalan", 5, "DES", "Safety audit", "Audit keselamatan", false],
+        ["Open to traffic", "Buka untuk lalu lintas", 2, "PM", "Opening record", "Berita acara pembukaan", false]
+      ]}
+    ]
+  },
+  "bridges": {
+    "name": {"en": "Bridge project", "id": "Proyek jembatan"},
+    "risks": [{"en": "River level stops substructure work", "id": "Muka air sungai menghentikan pekerjaan bawah"}],
+    "phases": [
+      {"en": "Investigation", "id": "Investigasi", "tasks": [
+        ["Investigate ground and hydrology", "Selidiki tanah dan hidrologi", 20, "GEO", "Investigation report", "Laporan investigasi", false],
+        ["Survey site", "Survei lokasi", 10, "SUR", "Site survey", "Survei lokasi", true]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design structure", "Rancang struktur", 35, "DES", "Structural design", "Desain struktur", false],
+        ["Check design independently", "Periksa desain secara independen", 10, "PM", "Check certificate", "Sertifikat pemeriksaan", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Build foundations and piers", "Bangun fondasi dan pilar", 45, "SUP", "Substructure", "Struktur bawah", false],
+        ["Erect deck and bearings", "Pasang gelagar dan perletakan", 35, "SUP", "Deck", "Lantai jembatan", false]
+      ]},
+      {"en": "Acceptance", "id": "Penerimaan", "tasks": [
+        ["Load test", "Uji beban", 5, "DES", "Load test report", "Laporan uji beban", false],
+        ["Inspect and hand over", "Periksa dan serahkan", 5, "PM", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  },
+  "structural-engineering": {
+    "name": {"en": "Structural engineering", "id": "Rekayasa struktur"},
+    "risks": [{"en": "Existing structure is weaker than assumed", "id": "Struktur eksisting lebih lemah dari asumsi"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Inspect existing structure", "Periksa struktur eksisting", 8, "DES", "Condition report", "Laporan kondisi", false],
+        ["Test materials", "Uji material", 10, "GEO", "Test results", "Hasil uji", true]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Analyse and design", "Analisis dan desain", 20, "DES", "Calculations and drawings", "Perhitungan dan gambar", false],
+        ["Approve design", "Setujui desain", 8, "PM", "Design approval", "Persetujuan desain", false]
+      ]},
+      {"en": "Works", "id": "Pekerjaan", "tasks": [
+        ["Carry out structural works", "Laksanakan pekerjaan struktur", 30, "SUP", "Completed structure", "Struktur selesai", false],
+        ["Verify and certify", "Verifikasi dan sertifikasi", 5, "DES", "Certificate", "Sertifikat", false]
+      ]}
+    ]
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "farming": {
+    "name": {"en": "Crop farming", "id": "Pertanian tanaman"},
+    "risks": [{"en": "Drought or flood hits the growing window", "id": "Kekeringan atau banjir di masa tanam"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Test soil and plan crop", "Uji tanah dan rencanakan tanaman", 8, "AGR", "Crop plan", "Rencana tanam", false],
+        ["Buy inputs and contract buyers", "Beli sarana dan ikat pembeli", 10, "PRO", "Inputs", "Sarana produksi", true]
+      ]},
+      {"en": "Growing", "id": "Budidaya", "tasks": [
+        ["Prepare land and plant", "Olah lahan dan tanam", 10, "FLD", "Planted area", "Lahan tertanam", false],
+        ["Maintain crop and control pests", "Rawat tanaman dan kendalikan hama", 80, "FLD", "Field records", "Catatan lapangan", false]
+      ]},
+      {"en": "Harvest", "id": "Panen", "tasks": [
+        ["Harvest and store", "Panen dan simpan", 15, "FLD", "Harvested yield", "Hasil panen", false],
+        ["Sell and review season", "Jual dan evaluasi musim", 10, "SAL", "Sales record", "Catatan penjualan", false]
+      ]}
+    ]
+  },
+  "plantation": {
+    "name": {"en": "Plantation development", "id": "Pengembangan perkebunan"},
+    "risks": [{"en": "Seedlings are not ready for the rains", "id": "Bibit belum siap saat musim hujan"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Verify land status and suitability", "Verifikasi status dan kesesuaian lahan", 30, "AGR", "Land study", "Studi lahan", false],
+        ["Order seed and set nursery", "Pesan benih dan buat pembibitan", 20, "PRO", "Nursery", "Pembibitan", false]
+      ]},
+      {"en": "Establishment", "id": "Penanaman", "tasks": [
+        ["Raise seedlings", "Pelihara bibit", 180, "AGR", "Seedlings", "Bibit", false],
+        ["Build roads and drainage", "Bangun jalan dan drainase", 90, "FLD", "Field infrastructure", "Infrastruktur kebun", true],
+        ["Plant blocks", "Tanam blok", 45, "FLD", "Planted blocks", "Blok tertanam", false]
+      ]},
+      {"en": "Immature phase", "id": "Tanaman belum menghasilkan", "tasks": [
+        ["Fertilise and maintain", "Pupuk dan rawat", 240, "FLD", "Maintenance records", "Catatan pemeliharaan", false],
+        ["Plan offtake and mill supply", "Rencanakan penjualan hasil", 10, "SAL", "Offtake plan", "Rencana penjualan", false]
+      ]}
+    ]
+  },
+  "livestock": {
+    "name": {"en": "Livestock project", "id": "Proyek peternakan"},
+    "risks": [{"en": "Disease outbreak in the herd", "id": "Wabah penyakit pada ternak"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Design housing and biosecurity", "Rancang kandang dan biosekuriti", 10, "AGR", "Farm design", "Desain peternakan", false],
+        ["Build housing", "Bangun kandang", 30, "FLD", "Housing", "Kandang", false]
+      ]},
+      {"en": "Stocking", "id": "Pengisian", "tasks": [
+        ["Source animals and feed", "Adakan ternak dan pakan", 15, "PRO", "Stock and feed", "Ternak dan pakan", false],
+        ["Quarantine and vaccinate", "Karantina dan vaksinasi", 15, "AGR", "Health records", "Catatan kesehatan", false]
+      ]},
+      {"en": "Production", "id": "Produksi", "tasks": [
+        ["Rear and monitor growth", "Pelihara dan pantau pertumbuhan", 90, "FLD", "Growth records", "Catatan pertumbuhan", false],
+        ["Sell and settle", "Jual dan selesaikan", 8, "SAL", "Sales record", "Catatan penjualan", false]
+      ]}
+    ]
+  },
+  "aquaculture": {
+    "name": {"en": "Aquaculture project", "id": "Proyek akuakultur"},
+    "risks": [{"en": "Water quality crashes in ponds", "id": "Kualitas air kolam memburuk"}],
+    "phases": [
+      {"en": "Site", "id": "Lokasi", "tasks": [
+        ["Test water and design ponds", "Uji air dan rancang kolam", 10, "AGR", "Pond design", "Desain kolam", false],
+        ["Build ponds and pumps", "Bangun kolam dan pompa", 30, "FLD", "Ponds", "Kolam", false]
+      ]},
+      {"en": "Culture", "id": "Budidaya", "tasks": [
+        ["Source seed stock and feed", "Adakan benur atau benih dan pakan", 10, "PRO", "Seed and feed", "Benih dan pakan", false],
+        ["Stock and grow", "Tebar dan besarkan", 90, "FLD", "Culture log", "Catatan budidaya", false]
+      ]},
+      {"en": "Harvest", "id": "Panen", "tasks": [
+        ["Harvest and chill", "Panen dan dinginkan", 5, "FLD", "Harvest", "Hasil panen", false],
+        ["Deliver and review cycle", "Kirim dan evaluasi siklus", 5, "SAL", "Delivery record", "Catatan pengiriman", false]
+      ]}
+    ]
+  },
+  "agricultural-development": {
+    "name": {"en": "Agricultural development programme", "id": "Program pembangunan pertanian"},
+    "risks": [{"en": "Farmers do not adopt the practice", "id": "Petani tidak mengadopsi praktik baru"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Survey farmers and markets", "Survei petani dan pasar", 20, "AGR", "Baseline survey", "Survei baseline", false],
+        ["Agree targets with stakeholders", "Sepakati target dengan pemangku kepentingan", 8, "PM", "Programme design", "Desain program", false]
+      ]},
+      {"en": "Setup", "id": "Persiapan", "tasks": [
+        ["Form farmer groups", "Bentuk kelompok tani", 15, "FLD", "Groups", "Kelompok", false],
+        ["Procure inputs and equipment", "Adakan sarana dan alat", 20, "PRO", "Inputs", "Sarana", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Run demonstration plots", "Jalankan demplot", 90, "AGR", "Demonstration results", "Hasil demplot", false],
+        ["Link buyers", "Hubungkan pembeli", 40, "SAL", "Buyer agreements", "Kesepakatan pembeli", true],
+        ["Evaluate adoption", "Evaluasi adopsi", 15, "PM", "Evaluation report", "Laporan evaluasi", false]
+      ]}
+    ]
+  }
+}

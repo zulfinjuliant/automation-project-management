@@ -1,0 +1,74 @@
+{
+  "production-planning": {
+    "name": {"en": "Production planning", "id": "Perencanaan produksi"},
+    "risks": [{"en": "Demand forecast is inaccurate", "id": "Prakiraan permintaan tidak akurat"}],
+    "phases": [
+      {"en": "Demand", "id": "Permintaan", "tasks": [
+        ["Forecast demand", "Prakirakan permintaan", 8, "IE", "Demand forecast", "Prakiraan permintaan", false],
+        ["Measure line capacity", "Ukur kapasitas lini", 8, "PRD", "Capacity study", "Studi kapasitas", true]
+      ]},
+      {"en": "Plan", "id": "Rencana", "tasks": [
+        ["Build master schedule", "Susun jadwal induk produksi", 6, "IE", "Master schedule", "Jadwal induk", false],
+        ["Plan materials and maintenance windows", "Rencanakan material dan jendela perawatan", 6, "MNT", "Material and maintenance plan", "Rencana material dan perawatan", false]
+      ]},
+      {"en": "Execution", "id": "Pelaksanaan", "tasks": [
+        ["Run and adjust first cycle", "Jalankan dan sesuaikan siklus pertama", 20, "PRD", "Cycle results", "Hasil siklus", false],
+        ["Review plan accuracy", "Tinjau akurasi rencana", 3, "PM", "Review record", "Catatan tinjauan", false]
+      ]}
+    ]
+  },
+  "factory-expansion": {
+    "name": {"en": "Factory expansion", "id": "Perluasan pabrik"},
+    "risks": [{"en": "Tie-in work stops current production", "id": "Penyambungan menghentikan produksi berjalan"}],
+    "phases": [
+      {"en": "Feasibility", "id": "Kelayakan", "tasks": [
+        ["Confirm demand and capacity case", "Konfirmasi kasus permintaan dan kapasitas", 10, "IE", "Capacity case", "Kasus kapasitas", false],
+        ["Design layout and utilities", "Rancang tata letak dan utilitas", 20, "IE", "Layout", "Tata letak", false]
+      ]},
+      {"en": "Build", "id": "Pembangunan", "tasks": [
+        ["Build and fit out area", "Bangun dan siapkan area", 60, "PM", "Ready area", "Area siap", false],
+        ["Order production equipment", "Pesan peralatan produksi", 60, "PRD", "Equipment", "Peralatan", true]
+      ]},
+      {"en": "Start-up", "id": "Start-up", "tasks": [
+        ["Install and commission lines", "Pasang dan komisioning lini", 20, "MNT", "Commissioned lines", "Lini siap", false],
+        ["Ramp up and verify quality", "Naikkan produksi dan verifikasi mutu", 20, "QA", "Quality approval", "Persetujuan mutu", false]
+      ]}
+    ]
+  },
+  "industrial-automation": {
+    "name": {"en": "Industrial automation", "id": "Otomasi industri"},
+    "risks": [{"en": "Machine interfaces are undocumented", "id": "Antarmuka mesin tidak terdokumentasi"}],
+    "phases": [
+      {"en": "Definition", "id": "Definisi", "tasks": [
+        ["Select process and measure baseline", "Pilih proses dan ukur baseline", 8, "IE", "Baseline", "Baseline", false],
+        ["Assess safety requirements", "Kaji persyaratan keselamatan", 5, "QA", "Safety assessment", "Kajian keselamatan", false]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Design cell and controls", "Rancang sel dan kendali", 20, "IE", "Control design", "Desain kendali", false],
+        ["Build and test off line", "Rakit dan uji di luar lini", 30, "MNT", "Factory test", "Uji pabrik", false]
+      ]},
+      {"en": "Deployment", "id": "Penerapan", "tasks": [
+        ["Install and train operators", "Pasang dan latih operator", 10, "PRD", "Trained operators", "Operator terlatih", false],
+        ["Validate performance and safety", "Validasi kinerja dan keselamatan", 10, "QA", "Validation report", "Laporan validasi", false]
+      ]}
+    ]
+  },
+  "lean-manufacturing": {
+    "name": {"en": "Lean manufacturing", "id": "Manufaktur lean"},
+    "risks": [{"en": "Gains fade after the event", "id": "Perbaikan luntur setelah kegiatan"}],
+    "phases": [
+      {"en": "Define", "id": "Definisi", "tasks": [
+        ["Map value stream", "Petakan aliran nilai", 8, "IE", "Value stream map", "Peta aliran nilai", false],
+        ["Collect quality and downtime data", "Kumpulkan data mutu dan downtime", 10, "QA", "Data set", "Data", true]
+      ]},
+      {"en": "Improve", "id": "Perbaikan", "tasks": [
+        ["Run improvement events", "Jalankan kegiatan perbaikan", 15, "PRD", "Action results", "Hasil tindakan", false],
+        ["Restore equipment basics", "Pulihkan kondisi dasar mesin", 10, "MNT", "Maintenance standard", "Standar perawatan", true]
+      ]},
+      {"en": "Sustain", "id": "Pemeliharaan hasil", "tasks": [
+        ["Write standard work", "Tulis standar kerja", 5, "IE", "Standard work", "Standar kerja", false],
+        ["Audit and review gains", "Audit dan tinjau hasil", 20, "PM", "Audit results", "Hasil audit", false]
+      ]}
+    ]
+  }
+}

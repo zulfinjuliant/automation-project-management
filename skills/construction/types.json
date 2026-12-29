@@ -1,0 +1,24 @@
+{
+  "building-construction": {
+    "name": {"en": "Building construction", "id": "Konstruksi gedung"},
+    "risks": [{"en": "Ground conditions differ from the survey", "id": "Kondisi tanah berbeda dari hasil survei"}],
+    "phases": [
+      {"en": "Preconstruction", "id": "Prakonstruksi", "tasks": [
+        ["Finalise design and permits", "Finalkan desain dan izin", 20, "ENG", "Permit drawings", "Gambar izin", false],
+        ["Tender subcontractors", "Tender subkontraktor", 15, "PRO", "Subcontracts", "Subkontrak", true]
+      ]},
+      {"en": "Structure", "id": "Struktur", "tasks": [
+        ["Build foundations", "Kerjakan fondasi", 20, "STR", "Foundations", "Fondasi", false],
+        ["Erect structural frame", "Dirikan rangka struktur", 40, "STR", "Frame", "Rangka", false]
+      ]},
+      {"en": "Enclosure and services", "id": "Selubung dan utilitas", "tasks": [
+        ["Install envelope and roof", "Pasang selubung dan atap", 25, "STR", "Weathertight building", "Bangunan kedap cuaca", false],
+        ["Install mechanical and electrical", "Pasang mekanikal dan elektrikal", 35, "MEP", "Building services", "Utilitas gedung", true]
+      ]},
+      {"en": "Completion", "id": "Penyelesaian", "tasks": [
+        ["Complete finishes", "Selesaikan pekerjaan akhir", 30, "FIN", "Finished areas", "Area selesai", false],
+        ["Inspect and hand over", "Periksa dan serahkan", 8, "QS", "Handover certificate", "Berita acara serah terima", false]
+      ]}
+    ]
+  }
+}

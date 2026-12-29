@@ -1,0 +1,94 @@
+{
+  "vehicle-manufacturing": {
+    "name": {"en": "Vehicle manufacturing", "id": "Manufaktur kendaraan"},
+    "risks": [{"en": "Tooling is late for trial builds", "id": "Tooling terlambat untuk perakitan percobaan"}],
+    "phases": [
+      {"en": "Definition", "id": "Definisi", "tasks": [
+        ["Freeze vehicle requirements", "Bekukan persyaratan kendaraan", 20, "ENG", "Requirement set", "Daftar persyaratan", false],
+        ["Source parts and tooling", "Cari pemasok komponen dan tooling", 30, "PRO", "Supplier contracts", "Kontrak pemasok", false]
+      ]},
+      {"en": "Industrialisation", "id": "Industrialisasi", "tasks": [
+        ["Prepare assembly line", "Siapkan lini perakitan", 60, "OPS", "Assembly line", "Lini perakitan", false],
+        ["Validate prototypes", "Validasi prototipe", 50, "ENG", "Test reports", "Laporan uji", true]
+      ]},
+      {"en": "Launch", "id": "Peluncuran", "tasks": [
+        ["Run trial builds", "Jalankan perakitan percobaan", 20, "OPS", "Trial results", "Hasil percobaan", false],
+        ["Certify safety and start production", "Sertifikasi keselamatan dan mulai produksi", 20, "SAF", "Type approval", "Sertifikat tipe", false]
+      ]}
+    ]
+  },
+  "fleet-management": {
+    "name": {"en": "Fleet management", "id": "Manajemen armada"},
+    "risks": [{"en": "Vehicle delivery is delayed by the dealer", "id": "Pengiriman unit dari dealer tertunda"}],
+    "phases": [
+      {"en": "Analysis", "id": "Analisis", "tasks": [
+        ["Analyse utilisation and cost", "Analisis utilisasi dan biaya", 10, "OPS", "Fleet baseline", "Baseline armada", false],
+        ["Specify replacement vehicles", "Tetapkan spesifikasi unit pengganti", 8, "ENG", "Specification", "Spesifikasi", false]
+      ]},
+      {"en": "Acquisition", "id": "Pengadaan", "tasks": [
+        ["Tender and order vehicles", "Tender dan pesan unit", 30, "PRO", "Purchase orders", "Pesanan pembelian", false],
+        ["Set maintenance and safety rules", "Atur perawatan dan aturan keselamatan", 8, "SAF", "Fleet policy", "Kebijakan armada", false]
+      ]},
+      {"en": "Deployment", "id": "Penempatan", "tasks": [
+        ["Receive, fit and register", "Terima, lengkapi dan daftarkan", 20, "OPS", "Ready fleet", "Armada siap", false],
+        ["Train drivers and review", "Latih pengemudi dan tinjau", 10, "SAF", "Training record", "Catatan pelatihan", false]
+      ]}
+    ]
+  },
+  "railway": {
+    "name": {"en": "Railway project", "id": "Proyek perkeretaapian"},
+    "risks": [{"en": "Track possession windows are cut", "id": "Jadwal window time dipersingkat"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Survey and design track and systems", "Survei dan rancang jalur serta sistem", 60, "ENG", "Design package", "Paket desain", false],
+        ["Assess safety case", "Susun kajian keselamatan", 30, "SAF", "Safety case", "Kajian keselamatan", false]
+      ]},
+      {"en": "Supply", "id": "Pasokan", "tasks": [
+        ["Procure rail, signals and stock", "Adakan rel, persinyalan dan sarana", 120, "PRO", "Materials", "Material", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Build and install under possession", "Bangun dan pasang pada window time", 150, "OPS", "Installed assets", "Aset terpasang", false]
+      ]},
+      {"en": "Acceptance", "id": "Penerimaan", "tasks": [
+        ["Test and trial run", "Uji dan uji coba operasi", 30, "ENG", "Trial report", "Laporan uji coba", false],
+        ["Obtain operating permit", "Peroleh izin operasi", 20, "PM", "Operating permit", "Izin operasi", false]
+      ]}
+    ]
+  },
+  "aviation": {
+    "name": {"en": "Aviation project", "id": "Proyek penerbangan"},
+    "risks": [{"en": "Authority inspection is rescheduled", "id": "Inspeksi otoritas dijadwal ulang"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Define requirement and compliance basis", "Tetapkan kebutuhan dan dasar kepatuhan", 15, "SAF", "Compliance matrix", "Matriks kepatuhan", false],
+        ["Plan resources and contracts", "Rencanakan sumber daya dan kontrak", 15, "PRO", "Contracts", "Kontrak", false]
+      ]},
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Develop procedures and manuals", "Susun prosedur dan manual", 25, "OPS", "Manuals", "Manual", false],
+        ["Modify facilities or aircraft", "Modifikasi fasilitas atau pesawat", 40, "ENG", "Completed modification", "Modifikasi selesai", true]
+      ]},
+      {"en": "Approval", "id": "Persetujuan", "tasks": [
+        ["Train crews and trial", "Latih kru dan uji coba", 20, "OPS", "Training and trial record", "Catatan latihan dan uji", false],
+        ["Obtain authority approval", "Peroleh persetujuan otoritas", 30, "SAF", "Approval", "Persetujuan", false]
+      ]}
+    ]
+  },
+  "transport-infrastructure": {
+    "name": {"en": "Transport infrastructure", "id": "Infrastruktur transportasi"},
+    "risks": [{"en": "Traffic management is refused", "id": "Rekayasa lalu lintas ditolak"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Forecast demand and options", "Prakirakan permintaan dan opsi", 30, "ENG", "Transport study", "Studi transportasi", false],
+        ["Consult and permit", "Konsultasi dan perizinan", 40, "PM", "Permits", "Izin", false]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Procure contractor", "Adakan kontraktor", 30, "PRO", "Contract", "Kontrak", false],
+        ["Build facility", "Bangun fasilitas", 180, "OPS", "Facility", "Fasilitas", false]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Audit safety", "Audit keselamatan", 10, "SAF", "Safety audit", "Audit keselamatan", false],
+        ["Open and hand over", "Buka dan serahkan", 5, "PM", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  }
+}

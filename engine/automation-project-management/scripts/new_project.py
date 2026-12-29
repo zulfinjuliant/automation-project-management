@@ -1,0 +1,121 @@
+#!/usr/bin/env python3
+"""Create a starter project file from an industry profile (industries/<name>/profile.json), in English or Indonesian.
+
+Durations, roles and risks are template suggestions, not facts. Budget, end date, sponsor and risk scores are left empty.
+"""
+import argparse
+import os
+
+from industry import load_profiles
+from pm_common import ProjectError, check_id, parse_date, run, save
+
+TEXT = {"en": {"summary": "{} Review template estimates with the team.", "accept": "{} reviewed and accepted by the accountable owner",
+               "gate": "Gate evidence reviewed and recorded", "done": "{} complete", "start": "Project start",
+               "assume": "Durations, roles and dependencies come from a generic template and are not yet confirmed",
+               "label": "TEMPLATE DRAFT - unconfirmed estimates"},
+        "id": {"summary": "{} Tinjau estimasi template bersama tim.", "accept": "{} ditinjau dan diterima oleh penanggung jawab",
+               "gate": "Bukti gate ditinjau dan dicatat", "done": "{} selesai", "start": "Proyek dimulai",
+               "assume": "Durasi, peran, dan ketergantungan berasal dari template umum dan belum dikonfirmasi",
+               "label": "DRAF TEMPLATE - estimasi belum dikonfirmasi"}}
+
+
+def blank(project):
+    """An empty project file around `project`."""
+    check_id(project)
+    data = {"schema_version": "1.0", "project": project, "calendar": {"working_days": [0, 1, 2, 3, 4], "holidays": []},
+            "resources": [], "tasks": [], "milestone_sequence": [], "raci": {}}
+    for key in ("assumptions", "risks", "issues", "dependencies", "change_requests", "facts", "vendors",
+                "quality_checks", "audit_events"):
+        data[key] = []
+    return data
+
+
+def build(industry, project_id, name, start, lang="en", kind=None):
+    profiles = load_profiles()
+    if industry not in profiles:
+        raise ProjectError(f"Unknown industry '{industry}'. Choose from: {', '.join(profiles)}")
+    if lang not in TEXT:
+        raise ProjectError("Language must be 'en' or 'id'.")
+    if not parse_date(start, "start date"):
+        raise ProjectError("A start date is required.")
+    prof, text = profiles[industry], TEXT[lang]
+    if kind and kind not in prof["types"]:
+        raise ProjectError(f"Unknown project type '{kind}' for {industry}. Choose from: {', '.join(prof['types'])}")
+    chosen = prof["types"][kind] if kind else {"phases": prof["phases"], "risks": []}
+    tasks, raci, gates, previous = [], {}, [], []
+    for n, phase in enumerate(chosen["phases"], 1):
+        tasks.append({"id": str(n), "type": "summary", "name": phase[lang]})
+        # a schedule network needs one start, even when the first activities run side by side
+        if n == 1 and len(phase["tasks"]) > 1 and phase["tasks"][1][6]:
+            title = text["start"]
+            tasks.append({"id": "1.0", "parent": "1", "type": "milestone", "name": title, "description": title,
+                          "deliverable": title, "acceptance_criteria": text["gate"], "owner": "PM", "duration": 0,
+                          "predecessors": [], "priority": "High", "status": "Not Started", "progress": 0,
+                          "origin": "recommendation"})
+            raci["1.0"] = {"PM": "RA", "SPONSOR": "I"}
+            previous = ["1.0"]
+        group = []  # tasks running side by side
+        for m, (en, idn, days, role, den, did, parallel) in enumerate(phase["tasks"], 1):
+            tid = f"{n}.{m}"
+            if parallel and group:
+                preds = next(t for t in tasks if t["id"] == group[0])["predecessors"]
+                group.append(tid)
+            else:
+                preds = [{"id": i, "type": "FS", "lag": 0} for i in (group or previous)]
+                group = [tid]
+            title, deliverable = (en, den) if lang == "en" else (idn, did)
+            tasks.append({"id": tid, "parent": str(n), "type": "task", "name": title, "description": title,
+                          "deliverable": deliverable, "acceptance_criteria": text["accept"].format(deliverable),
+                          "owner": role, "duration": days, "predecessors": list(preds), "priority": "Medium",
+                          "status": "Not Started", "progress": 0, "origin": "recommendation",
+                          "assignments": [{"resource": role, "allocation": 100}]})
+            raci[tid] = {"PM": "RA"} if role == "PM" else {role: "R", "PM": "A"}
+            raci[tid]["SPONSOR"] = "I"
+        gate = f"{n}.{len(phase['tasks']) + 1}"
+        title = text["done"].format(phase[lang])
+        # every task of the phase feeds the gate, so no branch is left open-ended
+        tasks.append({"id": gate, "parent": str(n), "type": "milestone", "name": title, "description": title,
+                      "deliverable": title, "acceptance_criteria": text["gate"], "owner": "PM", "duration": 0,
+                      "predecessors": [{"id": f"{n}.{m}", "type": "FS", "lag": 0} for m in range(1, len(phase["tasks"]) + 1)],
+                      "priority": "High", "status": "Not Started", "progress": 0, "origin": "recommendation"})
+        raci[gate] = {"PM": "RA", "SPONSOR": "I"}
+        gates.append(gate)
+        previous = [gate]
+    project = {"id": project_id, "name": name, "start_date": start, "version": 1, "language": lang,
+               "industry": industry, "methodology": prof["methodology"], "data_label": text["label"],
+               "suggested_risks": [r[lang] for r in chosen["risks"] + prof["risks"]],
+               "suggested_kpis": [k[lang] for k in prof["kpis"]],
+               "suggested_quality_checks": [c[lang] for c in prof["checks"]]}
+    if kind:
+        project["project_type"] = kind
+    data = blank(project)
+    data.update(resources=[{"id": k, "name": v[lang], "role": v[lang], "capacity_pct": 100} for k, v in prof["roles"].items()],
+                tasks=tasks, milestone_sequence=gates, raci=raci,
+                assumptions=[{"id": "ASM-001", "description": text["assume"], "owner": "PM", "status": "Open"}])
+    return data
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--list", action="store_true", help="list industry profiles")
+    ap.add_argument("--industry", default="business-management")
+    ap.add_argument("--id")
+    ap.add_argument("--name")
+    ap.add_argument("--start")
+    ap.add_argument("--lang", default="en", choices=["en", "id"])
+    ap.add_argument("--out")
+    a = ap.parse_args()
+    if a.list:
+        for key, p in load_profiles().items():
+            print(f"{key:16}{p['name']['en']} / {p['name']['id']}")
+        return
+    if not all((a.id, a.name, a.start, a.out)):
+        raise ProjectError("--id, --name, --start and --out are required.")
+    if os.path.exists(a.out):
+        raise ProjectError(f"{a.out} already exists. Choose another name so no project is overwritten.")
+    save(a.out, build(a.industry, a.id, a.name, a.start, a.lang))
+    print("Created", a.out)
+
+
+if __name__ == "__main__":
+    run(main)

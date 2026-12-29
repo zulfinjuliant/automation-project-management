@@ -1,0 +1,52 @@
+{
+  "name": "automation-project-management",
+  "version": "3.2.2",
+  "description": "Automation Project Management for 25 business, engineering, energy, commercial and public-sector fields: plan, schedule, forecast, control and report. English and Indonesian.",
+  "license": "MIT",
+  "author": "Zulfindra juliant",
+  "bin": {
+    "automation-project-management": "cli/index.mjs"
+  },
+  "files": [
+    "cli/",
+    "core/",
+    "industries/",
+    "methodologies/",
+    "automation/",
+    "deliverables/",
+    "engine/",
+    "assets/",
+    "skills/",
+    "docs/",
+    "examples/",
+    ".claude-plugin/",
+    ".antigravity-plugin/",
+    ".codex-plugin/",
+    ".hermes-plugin/",
+    ".muse-plugin/",
+    ".opencode/",
+    ".github/",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "plugin.json",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "agent-skills",
+    "project-management",
+    "automation",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "opencode",
+    "hermes",
+    "muse",
+    "github-copilot"
+  ]
+}

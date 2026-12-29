@@ -1,0 +1,91 @@
+{
+  "financial-planning": {
+    "name": {"en": "Financial planning", "id": "Perencanaan keuangan"},
+    "risks": [{"en": "Key assumptions prove wrong", "id": "Asumsi utama ternyata keliru"}],
+    "phases": [
+      {"en": "Inputs", "id": "Masukan", "tasks": [
+        ["Collect actuals and drivers", "Kumpulkan realisasi dan pendorong biaya", 8, "ACC", "Data pack", "Paket data", false],
+        ["Agree assumptions", "Sepakati asumsi", 4, "CTRL", "Assumption list", "Daftar asumsi", false]
+      ]},
+      {"en": "Model", "id": "Model", "tasks": [
+        ["Build forecast and cash model", "Susun model proyeksi dan kas", 10, "CTRL", "Financial model", "Model keuangan", false],
+        ["Run scenarios", "Jalankan skenario", 5, "ACC", "Scenario pack", "Paket skenario", false]
+      ]},
+      {"en": "Approval", "id": "Persetujuan", "tasks": [
+        ["Present plan to management", "Presentasikan rencana ke manajemen", 3, "PM", "Approved plan", "Rencana disetujui", false]
+      ]}
+    ]
+  },
+  "budgeting": {
+    "name": {"en": "Budget cycle", "id": "Penyusunan anggaran"},
+    "risks": [{"en": "Departments submit late", "id": "Departemen terlambat mengajukan"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Issue budget guidelines", "Terbitkan pedoman anggaran", 3, "CTRL", "Budget guideline", "Pedoman anggaran", false],
+        ["Prepare templates and history", "Siapkan templat dan data historis", 5, "ACC", "Budget templates", "Templat anggaran", false]
+      ]},
+      {"en": "Submission", "id": "Pengajuan", "tasks": [
+        ["Collect department budgets", "Kumpulkan anggaran departemen", 15, "PM", "Submissions", "Usulan anggaran", false],
+        ["Review and challenge figures", "Tinjau dan uji angka", 15, "CTRL", "Review notes", "Catatan tinjauan", true]
+      ]},
+      {"en": "Approval", "id": "Persetujuan", "tasks": [
+        ["Consolidate and approve", "Konsolidasi dan setujui", 8, "CTRL", "Approved budget", "Anggaran disetujui", false],
+        ["Load into ledger", "Masukkan ke buku besar", 3, "ACC", "Loaded budget", "Anggaran terinput", false]
+      ]}
+    ]
+  },
+  "accounting": {
+    "name": {"en": "Accounting close improvement", "id": "Perbaikan tutup buku akuntansi"},
+    "risks": [{"en": "Source data from other teams is late", "id": "Data dari tim lain terlambat"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Map the close calendar", "Petakan jadwal tutup buku", 5, "ACC", "Close calendar", "Jadwal tutup buku", false],
+        ["List adjustments and errors", "Daftar penyesuaian dan kesalahan", 5, "CTRL", "Issue list", "Daftar masalah", false]
+      ]},
+      {"en": "Redesign", "id": "Perbaikan", "tasks": [
+        ["Standardise reconciliations", "Standarkan rekonsiliasi", 10, "ACC", "Reconciliation standard", "Standar rekonsiliasi", false],
+        ["Update accounting policies", "Perbarui kebijakan akuntansi", 10, "CTRL", "Policy update", "Pembaruan kebijakan", true]
+      ]},
+      {"en": "Trial", "id": "Uji coba", "tasks": [
+        ["Run a trial close", "Lakukan uji tutup buku", 10, "ACC", "Trial close results", "Hasil uji tutup buku", false],
+        ["Sign off new close process", "Sahkan proses tutup buku baru", 2, "PM", "Sign-off", "Pengesahan", false]
+      ]}
+    ]
+  },
+  "auditing": {
+    "name": {"en": "Audit engagement", "id": "Penugasan audit"},
+    "risks": [{"en": "Evidence is incomplete or late", "id": "Bukti audit tidak lengkap atau terlambat"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Assess risk and set scope", "Nilai risiko dan tetapkan lingkup", 5, "AUD", "Audit plan", "Rencana audit", false],
+        ["Send evidence request", "Kirim permintaan bukti", 2, "PM", "Request list", "Daftar permintaan", false]
+      ]},
+      {"en": "Fieldwork", "id": "Pemeriksaan lapangan", "tasks": [
+        ["Test controls", "Uji pengendalian", 10, "AUD", "Control test results", "Hasil uji pengendalian", false],
+        ["Test balances", "Uji saldo", 10, "AUD", "Substantive results", "Hasil uji substantif", false]
+      ]},
+      {"en": "Reporting", "id": "Pelaporan", "tasks": [
+        ["Discuss findings with management", "Bahas temuan dengan manajemen", 5, "CTRL", "Management response", "Tanggapan manajemen", false],
+        ["Issue audit report", "Terbitkan laporan audit", 3, "AUD", "Audit report", "Laporan audit", false]
+      ]}
+    ]
+  },
+  "financial-reporting": {
+    "name": {"en": "Financial reporting", "id": "Pelaporan keuangan"},
+    "risks": [{"en": "A new reporting standard changes the figures", "id": "Standar pelaporan baru mengubah angka"}],
+    "phases": [
+      {"en": "Close", "id": "Tutup buku", "tasks": [
+        ["Close ledgers", "Tutup buku besar", 8, "ACC", "Trial balance", "Neraca saldo", false],
+        ["Review reconciliations", "Tinjau rekonsiliasi", 4, "CTRL", "Reviewed reconciliations", "Rekonsiliasi ditinjau", false]
+      ]},
+      {"en": "Statements", "id": "Laporan", "tasks": [
+        ["Prepare statements and notes", "Susun laporan dan catatan", 10, "ACC", "Draft statements", "Draf laporan", false],
+        ["Write management commentary", "Tulis ulasan manajemen", 6, "CTRL", "Commentary", "Ulasan", true]
+      ]},
+      {"en": "Release", "id": "Penerbitan", "tasks": [
+        ["Review with auditors", "Tinjau bersama auditor", 10, "AUD", "Review notes", "Catatan tinjauan", false],
+        ["Approve and publish", "Setujui dan terbitkan", 2, "PM", "Published report", "Laporan terbit", false]
+      ]}
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "recruitment": {
+    "name": {"en": "Recruitment", "id": "Rekrutmen"},
+    "risks": [{"en": "Qualified candidates are scarce", "id": "Kandidat yang memenuhi syarat langka"}],
+    "phases": [
+      {"en": "Requisition", "id": "Permintaan tenaga", "tasks": [
+        ["Define roles and requirements", "Tetapkan jabatan dan persyaratan", 5, "HR", "Job descriptions", "Uraian jabatan", false],
+        ["Approve headcount budget", "Setujui anggaran formasi", 3, "PM", "Approval record", "Catatan persetujuan", false]
+      ]},
+      {"en": "Sourcing", "id": "Pencarian", "tasks": [
+        ["Publish and source candidates", "Umumkan dan cari kandidat", 20, "REC", "Candidate pool", "Daftar kandidat", false],
+        ["Screen and interview", "Seleksi dan wawancara", 15, "REC", "Shortlist", "Daftar pendek", false]
+      ]},
+      {"en": "Hiring", "id": "Penerimaan", "tasks": [
+        ["Make offers", "Sampaikan penawaran kerja", 8, "HR", "Signed offers", "Penawaran ditandatangani", false],
+        ["Onboard new hires", "Orientasi karyawan baru", 10, "LND", "Onboarding record", "Catatan orientasi", false]
+      ]}
+    ]
+  },
+  "talent-management": {
+    "name": {"en": "Talent management", "id": "Manajemen talenta"},
+    "risks": [{"en": "Managers rate people inconsistently", "id": "Penilaian antar manajer tidak konsisten"}],
+    "phases": [
+      {"en": "Framework", "id": "Kerangka", "tasks": [
+        ["Define competency framework", "Susun kerangka kompetensi", 10, "HR", "Competency framework", "Kerangka kompetensi", false],
+        ["Prepare manager guidance", "Siapkan panduan manajer", 8, "LND", "Manager guide", "Panduan manajer", true]
+      ]},
+      {"en": "Assessment", "id": "Penilaian", "tasks": [
+        ["Assess performance and potential", "Nilai kinerja dan potensi", 15, "HR", "Assessment results", "Hasil penilaian", false],
+        ["Calibrate across units", "Kalibrasi antar unit", 5, "PM", "Talent grid", "Matriks talenta", false]
+      ]},
+      {"en": "Action", "id": "Tindak lanjut", "tasks": [
+        ["Agree succession plans", "Sepakati rencana suksesi", 8, "HR", "Succession plan", "Rencana suksesi", false],
+        ["Start development plans", "Mulai rencana pengembangan", 10, "LND", "Development plans", "Rencana pengembangan", false]
+      ]}
+    ]
+  },
+  "workforce-planning": {
+    "name": {"en": "Workforce planning", "id": "Perencanaan tenaga kerja"},
+    "risks": [{"en": "Business forecasts change the demand figures", "id": "Perubahan proyeksi bisnis mengubah kebutuhan"}],
+    "phases": [
+      {"en": "Supply", "id": "Ketersediaan", "tasks": [
+        ["Profile current workforce", "Profilkan tenaga kerja saat ini", 10, "HR", "Workforce profile", "Profil tenaga kerja", false],
+        ["Forecast attrition and retirement", "Prakirakan atrisi dan pensiun", 8, "REC", "Attrition forecast", "Prakiraan atrisi", true]
+      ]},
+      {"en": "Demand", "id": "Kebutuhan", "tasks": [
+        ["Forecast roles needed", "Prakirakan jabatan yang dibutuhkan", 10, "HR", "Demand forecast", "Prakiraan kebutuhan", false],
+        ["Analyse gaps", "Analisis kesenjangan", 5, "PM", "Gap analysis", "Analisis kesenjangan", false]
+      ]},
+      {"en": "Plan", "id": "Rencana", "tasks": [
+        ["Plan hire, train and redeploy actions", "Rencanakan rekrut, latih dan alih tugas", 8, "HR", "Workforce plan", "Rencana tenaga kerja", false],
+        ["Approve plan and budget", "Setujui rencana dan anggaran", 3, "PM", "Approval record", "Catatan persetujuan", false]
+      ]}
+    ]
+  },
+  "employee-development": {
+    "name": {"en": "Employee development", "id": "Pengembangan karyawan"},
+    "risks": [{"en": "Staff cannot be released for training", "id": "Karyawan sulit dilepas untuk pelatihan"}],
+    "phases": [
+      {"en": "Needs", "id": "Kebutuhan", "tasks": [
+        ["Analyse skill gaps", "Analisis kesenjangan keterampilan", 10, "LND", "Needs analysis", "Analisis kebutuhan", false],
+        ["Agree learning objectives", "Sepakati tujuan belajar", 3, "HR", "Learning objectives", "Tujuan belajar", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design curriculum", "Rancang kurikulum", 10, "LND", "Curriculum", "Kurikulum", false],
+        ["Select providers", "Pilih penyedia pelatihan", 8, "HR", "Provider selection", "Pilihan penyedia", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Run training cohorts", "Laksanakan angkatan pelatihan", 30, "LND", "Attendance and results", "Kehadiran dan hasil", false],
+        ["Measure application at work", "Ukur penerapan di pekerjaan", 10, "HR", "Evaluation report", "Laporan evaluasi", false]
+      ]}
+    ]
+  }
+}

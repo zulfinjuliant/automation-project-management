@@ -1,0 +1,56 @@
+{
+  "business-transformation": {
+    "name": {"en": "Business transformation", "id": "Transformasi bisnis"},
+    "risks": [{"en": "Staff resist the new way of working", "id": "Karyawan menolak cara kerja baru"}],
+    "phases": [
+      {"en": "Case for change", "id": "Alasan perubahan", "tasks": [
+        ["Assess current performance", "Nilai kinerja saat ini", 10, "AN", "Diagnostic", "Diagnostik", false],
+        ["Interview stakeholders", "Wawancarai pemangku kepentingan", 8, "CHG", "Interview notes", "Catatan wawancara", true]
+      ]},
+      {"en": "Target model", "id": "Model sasaran", "tasks": [
+        ["Design target operating model", "Rancang model operasi sasaran", 15, "LEAD", "Operating model", "Model operasi", false],
+        ["Plan transition waves", "Rencanakan gelombang transisi", 5, "PM", "Wave plan", "Rencana gelombang", false]
+      ]},
+      {"en": "Implementation", "id": "Implementasi", "tasks": [
+        ["Deliver first wave", "Jalankan gelombang pertama", 30, "CHG", "Wave results", "Hasil gelombang", false],
+        ["Track benefits", "Lacak manfaat", 30, "AN", "Benefit log", "Catatan manfaat", true]
+      ]}
+    ]
+  },
+  "organizational-restructuring": {
+    "name": {"en": "Organizational restructuring", "id": "Restrukturisasi organisasi"},
+    "risks": [{"en": "Legal consultation takes longer than planned", "id": "Konsultasi hukum lebih lama dari rencana"}],
+    "phases": [
+      {"en": "Analysis", "id": "Analisis", "tasks": [
+        ["Map structure, roles and cost", "Petakan struktur, peran dan biaya", 10, "AN", "Organization baseline", "Baseline organisasi", false],
+        ["Define design principles", "Tetapkan prinsip desain", 4, "LEAD", "Design principles", "Prinsip desain", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design new structure", "Rancang struktur baru", 10, "LEAD", "Structure chart", "Bagan struktur", false],
+        ["Plan employee communication", "Rencanakan komunikasi karyawan", 6, "CHG", "Communication plan", "Rencana komunikasi", true]
+      ]},
+      {"en": "Transition", "id": "Transisi", "tasks": [
+        ["Consult and appoint roles", "Konsultasi dan tetapkan jabatan", 20, "CHG", "Appointment list", "Daftar penempatan", false],
+        ["Stabilise and review", "Stabilkan dan tinjau", 15, "PM", "Review report", "Laporan tinjauan", false]
+      ]}
+    ]
+  },
+  "strategic-consulting": {
+    "name": {"en": "Strategic consulting engagement", "id": "Konsultasi strategis"},
+    "risks": [{"en": "The client changes the question midway", "id": "Klien mengubah pertanyaan di tengah jalan"}],
+    "phases": [
+      {"en": "Scoping", "id": "Penetapan lingkup", "tasks": [
+        ["Agree question and success test", "Sepakati pertanyaan dan ukuran sukses", 4, "LEAD", "Engagement letter", "Surat penugasan", false],
+        ["Request client data", "Minta data klien", 5, "AN", "Data request", "Permintaan data", false]
+      ]},
+      {"en": "Analysis", "id": "Analisis", "tasks": [
+        ["Test hypotheses", "Uji hipotesis", 15, "AN", "Analysis pack", "Paket analisis", false],
+        ["Hold client working sessions", "Adakan sesi kerja klien", 12, "CHG", "Session notes", "Catatan sesi", true]
+      ]},
+      {"en": "Recommendation", "id": "Rekomendasi", "tasks": [
+        ["Write recommendation", "Tulis rekomendasi", 8, "LEAD", "Final report", "Laporan akhir", false],
+        ["Present to the board", "Presentasikan ke direksi", 2, "PM", "Board decision", "Keputusan direksi", false]
+      ]}
+    ]
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "public-infrastructure": {
+    "name": {"en": "Public infrastructure", "id": "Infrastruktur publik"},
+    "risks": [{"en": "Budget release is delayed", "id": "Pencairan anggaran tertunda"}],
+    "phases": [
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Study need and design", "Kaji kebutuhan dan desain", 40, "POL", "Feasibility and design", "Kelayakan dan desain", false],
+        ["Budget and acquire land", "Anggarkan dan bebaskan lahan", 60, "FIN", "Approved budget", "Anggaran disetujui", false]
+      ]},
+      {"en": "Procurement", "id": "Pengadaan", "tasks": [
+        ["Tender works openly", "Tender pekerjaan secara terbuka", 45, "PRO", "Contract", "Kontrak", false]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Supervise construction", "Awasi konstruksi", 180, "FLD", "Progress records", "Catatan kemajuan", false]
+      ]},
+      {"en": "Accountability", "id": "Akuntabilitas", "tasks": [
+        ["Hand over and audit", "Serahterimakan dan audit", 20, "MEL", "Audit report", "Laporan audit", false]
+      ]}
+    ]
+  },
+  "government-program": {
+    "name": {"en": "Government programme", "id": "Program pemerintah"},
+    "risks": [{"en": "Beneficiary data is inaccurate", "id": "Data penerima manfaat tidak akurat"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Define outcomes and beneficiaries", "Tetapkan hasil dan sasaran", 20, "POL", "Programme design", "Desain program", false],
+        ["Approve budget", "Setujui anggaran", 30, "FIN", "Budget document", "Dokumen anggaran", false]
+      ]},
+      {"en": "Setup", "id": "Persiapan", "tasks": [
+        ["Verify beneficiaries", "Verifikasi penerima", 30, "FLD", "Verified list", "Daftar terverifikasi", false],
+        ["Procure goods and services", "Adakan barang dan jasa", 45, "PRO", "Contracts", "Kontrak", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Deliver to beneficiaries", "Salurkan ke penerima", 90, "FLD", "Delivery records", "Catatan penyaluran", false],
+        ["Monitor and handle complaints", "Pantau dan tangani aduan", 90, "MEL", "Monitoring reports", "Laporan monitoring", true],
+        ["Report to oversight", "Laporkan ke pengawas", 10, "PM", "Accountability report", "Laporan pertanggungjawaban", false]
+      ]}
+    ]
+  },
+  "public-policy": {
+    "name": {"en": "Public policy", "id": "Kebijakan publik"},
+    "risks": [{"en": "Political priorities shift", "id": "Prioritas politik bergeser"}],
+    "phases": [
+      {"en": "Problem", "id": "Masalah", "tasks": [
+        ["Gather evidence", "Kumpulkan bukti", 30, "POL", "Evidence review", "Tinjauan bukti", false],
+        ["Assess options and cost", "Kaji opsi dan biaya", 20, "FIN", "Regulatory impact assessment", "Analisis dampak regulasi", false]
+      ]},
+      {"en": "Consultation", "id": "Konsultasi", "tasks": [
+        ["Consult the public", "Konsultasi publik", 30, "FLD", "Consultation report", "Laporan konsultasi", false],
+        ["Draft the instrument", "Susun naskah kebijakan", 25, "POL", "Draft policy", "Naskah kebijakan", false]
+      ]},
+      {"en": "Adoption", "id": "Penetapan", "tasks": [
+        ["Obtain approval and publish", "Peroleh persetujuan dan umumkan", 45, "PM", "Enacted policy", "Kebijakan ditetapkan", false],
+        ["Set up monitoring", "Siapkan pemantauan", 10, "MEL", "Monitoring framework", "Kerangka pemantauan", false]
+      ]}
+    ]
+  },
+  "social-development": {
+    "name": {"en": "Social development", "id": "Pembangunan sosial"},
+    "risks": [{"en": "Community participation falls", "id": "Partisipasi masyarakat menurun"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Assess community needs", "Kaji kebutuhan masyarakat", 20, "FLD", "Needs assessment", "Kajian kebutuhan", false],
+        ["Set theory of change", "Susun teori perubahan", 10, "MEL", "Results framework", "Kerangka hasil", false]
+      ]},
+      {"en": "Mobilisation", "id": "Mobilisasi", "tasks": [
+        ["Form community committees", "Bentuk komite warga", 15, "FLD", "Committees", "Komite", false],
+        ["Arrange funding", "Atur pendanaan", 20, "FIN", "Funding", "Pendanaan", true]
+      ]},
+      {"en": "Implementation", "id": "Pelaksanaan", "tasks": [
+        ["Run activities", "Jalankan kegiatan", 90, "FLD", "Activity records", "Catatan kegiatan", false],
+        ["Evaluate outcomes", "Evaluasi hasil", 20, "MEL", "Evaluation", "Evaluasi", false]
+      ]}
+    ]
+  },
+  "ngo-project": {
+    "name": {"en": "NGO donor project", "id": "Proyek LSM berdonor"},
+    "risks": [{"en": "Donor reporting rules are missed", "id": "Aturan pelaporan donor terlewat"}],
+    "phases": [
+      {"en": "Proposal", "id": "Proposal", "tasks": [
+        ["Design logframe and budget", "Susun logframe dan anggaran", 15, "MEL", "Logframe and budget", "Logframe dan anggaran", false],
+        ["Sign grant agreement", "Tandatangani perjanjian hibah", 20, "PM", "Grant agreement", "Perjanjian hibah", false]
+      ]},
+      {"en": "Start-up", "id": "Awal", "tasks": [
+        ["Hire team and baseline survey", "Rekrut tim dan survei baseline", 25, "FLD", "Baseline", "Baseline", false],
+        ["Set financial controls and procurement", "Atur kontrol keuangan dan pengadaan", 10, "FIN", "Finance manual", "Manual keuangan", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Deliver activities", "Laksanakan kegiatan", 120, "FLD", "Activity reports", "Laporan kegiatan", false]
+      ]},
+      {"en": "Close", "id": "Penutupan", "tasks": [
+        ["Evaluate and report to donor", "Evaluasi dan laporkan ke donor", 20, "MEL", "Final report", "Laporan akhir", false],
+        ["Audit and close grant", "Audit dan tutup hibah", 15, "FIN", "Audit report", "Laporan audit", false]
+      ]}
+    ]
+  }
+}

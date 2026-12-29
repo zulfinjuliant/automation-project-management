@@ -1,0 +1,74 @@
+{
+  "contract-management": {
+    "name": {"en": "Contract management", "id": "Manajemen kontrak"},
+    "risks": [{"en": "Contracts are scattered and dates are missed", "id": "Kontrak tersebar dan tanggal terlewat"}],
+    "phases": [
+      {"en": "Inventory", "id": "Inventarisasi", "tasks": [
+        ["Collect existing contracts", "Kumpulkan kontrak yang ada", 10, "OPS", "Contract register", "Register kontrak", false],
+        ["Extract obligations and dates", "Ekstrak kewajiban dan tanggal", 10, "LAW", "Obligation list", "Daftar kewajiban", false]
+      ]},
+      {"en": "Process", "id": "Proses", "tasks": [
+        ["Design templates and approval flow", "Rancang templat dan alur persetujuan", 10, "LAW", "Templates", "Templat", false],
+        ["Set renewal reminders", "Atur pengingat perpanjangan", 5, "OPS", "Reminder calendar", "Kalender pengingat", true]
+      ]},
+      {"en": "Adoption", "id": "Penerapan", "tasks": [
+        ["Train contract owners", "Latih pemilik kontrak", 5, "LAW", "Training record", "Catatan pelatihan", false],
+        ["Review first cycle", "Tinjau siklus pertama", 10, "PM", "Review report", "Laporan tinjauan", false]
+      ]}
+    ]
+  },
+  "regulatory-compliance": {
+    "name": {"en": "Regulatory compliance", "id": "Kepatuhan regulasi"},
+    "risks": [{"en": "A regulation changes during the project", "id": "Regulasi berubah selama proyek"}],
+    "phases": [
+      {"en": "Obligations", "id": "Kewajiban", "tasks": [
+        ["Identify applicable rules", "Identifikasi aturan yang berlaku", 8, "LAW", "Obligation register", "Register kewajiban", false],
+        ["Assess current controls", "Nilai pengendalian saat ini", 10, "CMP", "Gap assessment", "Kajian kesenjangan", false]
+      ]},
+      {"en": "Remediation", "id": "Perbaikan", "tasks": [
+        ["Write policies and controls", "Susun kebijakan dan pengendalian", 15, "CMP", "Policies", "Kebijakan", false],
+        ["Change operating procedures", "Ubah prosedur kerja", 15, "OPS", "Procedures", "Prosedur", true]
+      ]},
+      {"en": "Assurance", "id": "Penjaminan", "tasks": [
+        ["Train affected staff", "Latih staf terkait", 5, "CMP", "Training record", "Catatan pelatihan", false],
+        ["Test and report compliance", "Uji dan laporkan kepatuhan", 8, "LAW", "Compliance report", "Laporan kepatuhan", false]
+      ]}
+    ]
+  },
+  "legal-operations": {
+    "name": {"en": "Legal operations", "id": "Operasional legal"},
+    "risks": [{"en": "Lawyers do not use the new intake process", "id": "Pengacara tidak memakai proses intake baru"}],
+    "phases": [
+      {"en": "Baseline", "id": "Baseline", "tasks": [
+        ["Measure matter volume and cycle time", "Ukur volume perkara dan waktu proses", 8, "OPS", "Matter baseline", "Baseline perkara", false],
+        ["Gather team pain points", "Kumpulkan kendala tim", 4, "PM", "Findings", "Temuan", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design intake and triage", "Rancang intake dan triase", 8, "LAW", "Intake design", "Desain intake", false],
+        ["Select tools and vendors", "Pilih alat dan vendor", 10, "OPS", "Selection record", "Catatan pemilihan", true]
+      ]},
+      {"en": "Rollout", "id": "Penerapan", "tasks": [
+        ["Pilot new process", "Uji coba proses baru", 15, "OPS", "Pilot results", "Hasil uji coba", false],
+        ["Adopt and set reporting", "Terapkan dan atur pelaporan", 8, "LAW", "Dashboard and guide", "Dasbor dan panduan", false]
+      ]}
+    ]
+  },
+  "governance": {
+    "name": {"en": "Governance", "id": "Tata kelola"},
+    "risks": [{"en": "Decision rights stay unclear", "id": "Kewenangan keputusan tetap tidak jelas"}],
+    "phases": [
+      {"en": "Review", "id": "Tinjauan", "tasks": [
+        ["Review board and committee charters", "Tinjau piagam dewan dan komite", 8, "LAW", "Charter review", "Tinjauan piagam", false],
+        ["Map decision authority", "Petakan kewenangan keputusan", 8, "CMP", "Authority matrix", "Matriks kewenangan", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Draft governance framework", "Susun kerangka tata kelola", 12, "LAW", "Governance framework", "Kerangka tata kelola", false],
+        ["Approve with the board", "Setujui bersama dewan", 5, "PM", "Board resolution", "Keputusan dewan", false]
+      ]},
+      {"en": "Embed", "id": "Penanaman", "tasks": [
+        ["Brief managers", "Sosialisasi ke manajer", 5, "CMP", "Briefing record", "Catatan sosialisasi", false],
+        ["Run first governance cycle", "Jalankan siklus tata kelola pertama", 20, "OPS", "Meeting records", "Risalah rapat", false]
+      ]}
+    ]
+  }
+}

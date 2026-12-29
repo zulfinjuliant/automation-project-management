@@ -1,0 +1,9 @@
+{
+  "name": "automation-project-management",
+  "version": "3.2.2",
+  "description": "Automation Project Management for 25 business, engineering, energy, commercial and public-sector fields: plan, schedule, forecast, control and report. English and Indonesian.",
+  "author": {
+    "name": "Zulfindra juliant"
+  },
+  "license": "MIT"
+}

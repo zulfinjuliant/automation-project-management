@@ -1,0 +1,75 @@
+{
+  "restaurant-development": {
+    "name": {"en": "Restaurant development", "id": "Pengembangan restoran"},
+    "risks": [{"en": "Fit-out and licence dates slip", "id": "Jadwal fit-out dan izin mundur"}],
+    "phases": [
+      {"en": "Concept", "id": "Konsep", "tasks": [
+        ["Define concept and location", "Tetapkan konsep dan lokasi", 10, "PM", "Concept brief", "Brief konsep", false],
+        ["Develop and cost menu", "Susun dan hitung biaya menu", 12, "CHF", "Costed menu", "Menu berbiaya", false]
+      ]},
+      {"en": "Build", "id": "Pembangunan", "tasks": [
+        ["Fit out kitchen and dining", "Bangun dapur dan ruang makan", 30, "OPS", "Premises", "Gerai", false],
+        ["Obtain licences and food safety", "Urus izin dan keamanan pangan", 25, "QA", "Licences", "Izin", true],
+        ["Select suppliers", "Pilih pemasok", 10, "PRO", "Supplier list", "Daftar pemasok", true]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Train crew and trial service", "Latih kru dan uji layanan", 10, "OPS", "Trial results", "Hasil uji layanan", false],
+        ["Open and review", "Buka dan tinjau", 10, "PM", "Opening review", "Tinjauan pembukaan", false]
+      ]}
+    ]
+  },
+  "food-production": {
+    "name": {"en": "Food production", "id": "Produksi pangan"},
+    "risks": [{"en": "A batch fails safety testing", "id": "Satu batch gagal uji keamanan"}],
+    "phases": [
+      {"en": "Product", "id": "Produk", "tasks": [
+        ["Develop recipe and shelf life", "Kembangkan resep dan umur simpan", 20, "CHF", "Product specification", "Spesifikasi produk", false],
+        ["Design food safety plan", "Susun rencana keamanan pangan", 10, "QA", "HACCP plan", "Rencana HACCP", false]
+      ]},
+      {"en": "Facility", "id": "Fasilitas", "tasks": [
+        ["Install and qualify equipment", "Pasang dan kualifikasi peralatan", 30, "OPS", "Qualified line", "Lini terkualifikasi", false],
+        ["Contract ingredient supply", "Kontrak pasokan bahan", 20, "PRO", "Supply contracts", "Kontrak pasokan", true]
+      ]},
+      {"en": "Approval", "id": "Persetujuan", "tasks": [
+        ["Run trial batches and testing", "Produksi percobaan dan pengujian", 10, "QA", "Test results", "Hasil uji", false],
+        ["Register product and start", "Daftarkan produk dan mulai", 20, "PM", "Registration", "Izin edar", false]
+      ]}
+    ]
+  },
+  "franchise": {
+    "name": {"en": "Franchise programme", "id": "Program waralaba"},
+    "risks": [{"en": "Franchisees do not follow standards", "id": "Penerima waralaba tidak mengikuti standar"}],
+    "phases": [
+      {"en": "Readiness", "id": "Kesiapan", "tasks": [
+        ["Document operating system", "Dokumentasikan sistem operasi", 20, "OPS", "Operations manual", "Manual operasional", false],
+        ["Standardise recipes", "Standarkan resep", 10, "CHF", "Recipe book", "Buku resep", false]
+      ]},
+      {"en": "Offer", "id": "Penawaran", "tasks": [
+        ["Draft agreement and fees", "Susun perjanjian dan biaya", 15, "PM", "Franchise agreement", "Perjanjian waralaba", false],
+        ["Set approved suppliers", "Tetapkan pemasok resmi", 8, "PRO", "Supplier agreement", "Perjanjian pemasok", false]
+      ]},
+      {"en": "Launch", "id": "Peluncuran", "tasks": [
+        ["Recruit and train first franchisee", "Rekrut dan latih mitra pertama", 25, "OPS", "Trained partner", "Mitra terlatih", false],
+        ["Audit first outlet", "Audit gerai pertama", 10, "QA", "Audit report", "Laporan audit", false]
+      ]}
+    ]
+  },
+  "catering": {
+    "name": {"en": "Catering contract", "id": "Proyek katering"},
+    "risks": [{"en": "Headcount changes late", "id": "Jumlah porsi berubah mendadak"}],
+    "phases": [
+      {"en": "Contract", "id": "Kontrak", "tasks": [
+        ["Agree menu, volume and price", "Sepakati menu, volume dan harga", 8, "PM", "Contract", "Kontrak", false],
+        ["Plan production and allergens", "Rencanakan produksi dan alergen", 6, "CHF", "Production plan", "Rencana produksi", false]
+      ]},
+      {"en": "Mobilise", "id": "Mobilisasi", "tasks": [
+        ["Order ingredients and equipment", "Pesan bahan dan peralatan", 8, "PRO", "Orders", "Pesanan", false],
+        ["Brief staff on hygiene", "Briefing higiene staf", 2, "QA", "Briefing record", "Catatan briefing", false]
+      ]},
+      {"en": "Service", "id": "Layanan", "tasks": [
+        ["Deliver service", "Laksanakan layanan", 20, "OPS", "Service log", "Catatan layanan", false],
+        ["Close account and review", "Tutup tagihan dan tinjau", 3, "PM", "Review record", "Catatan tinjauan", false]
+      ]}
+    ]
+  }
+}

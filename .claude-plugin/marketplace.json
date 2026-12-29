@@ -1,0 +1,13 @@
+{
+  "name": "pm-automation",
+  "owner": {
+    "name": "Zulfindra juliant"
+  },
+  "plugins": [
+    {
+      "name": "automation-project-management",
+      "source": "./",
+      "description": "Automation Project Management for 25 business, engineering, energy, commercial and public-sector fields: plan, schedule, forecast, control and report. English and Indonesian."
+    }
+  ]
+}

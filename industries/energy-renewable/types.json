@@ -1,0 +1,106 @@
+{
+  "solar": {
+    "name": {"en": "Solar power plant", "id": "PLTS"},
+    "risks": [{"en": "Grid connection approval is late", "id": "Persetujuan sambungan jaringan terlambat"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Assess resource and site", "Kaji sumber daya dan lokasi", 20, "DEV", "Yield study", "Studi produksi", false],
+        ["Secure land and grid agreement", "Amankan lahan dan perjanjian jaringan", 40, "DEV", "Agreements", "Perjanjian", false]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Design array and substation", "Rancang array dan gardu", 25, "ENG", "Design package", "Paket desain", false],
+        ["Procure modules and inverters", "Adakan modul dan inverter", 45, "PRO", "Equipment", "Peralatan", true]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Install structures, modules and cable", "Pasang struktur, modul dan kabel", 60, "CON", "Installed array", "Array terpasang", false],
+        ["Test and energise", "Uji dan beri tegangan", 10, "ENG", "Commissioning report", "Laporan komisioning", false]
+      ]},
+      {"en": "Operation", "id": "Operasi", "tasks": [
+        ["Run performance test and hand over", "Uji kinerja dan serahkan", 15, "PM", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  },
+  "wind": {
+    "name": {"en": "Wind farm", "id": "PLTB"},
+    "risks": [{"en": "Turbine transport route is constrained", "id": "Rute angkut turbin terbatas"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Measure wind resource", "Ukur potensi angin", 120, "DEV", "Wind data report", "Laporan data angin", false],
+        ["Permit site and connection", "Urus izin lokasi dan sambungan", 60, "DEV", "Permits", "Izin", false]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Design layout and balance of plant", "Rancang tata letak dan sarana penunjang", 30, "ENG", "Design package", "Paket desain", false],
+        ["Order turbines", "Pesan turbin", 120, "PRO", "Turbine supply", "Pasokan turbin", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Build roads and foundations", "Bangun jalan dan fondasi", 50, "CON", "Foundations", "Fondasi", false],
+        ["Erect and connect turbines", "Dirikan dan sambung turbin", 40, "CON", "Erected turbines", "Turbin berdiri", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Commission and test reliability", "Komisioning dan uji keandalan", 20, "ENG", "Reliability test", "Uji keandalan", false]
+      ]}
+    ]
+  },
+  "hydroelectric": {
+    "name": {"en": "Hydroelectric plant", "id": "PLTA"},
+    "risks": [{"en": "Geology in tunnels differs from forecast", "id": "Geologi terowongan berbeda dari perkiraan"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Study hydrology and geology", "Studi hidrologi dan geologi", 60, "DEV", "Feasibility study", "Studi kelayakan", false],
+        ["Assess environment and community", "Kaji lingkungan dan masyarakat", 60, "HSE", "Impact assessment", "Kajian dampak", false]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Design dam and powerhouse", "Rancang bendung dan rumah pembangkit", 60, "ENG", "Detailed design", "Desain rinci", false],
+        ["Procure turbines and generators", "Adakan turbin dan generator", 120, "PRO", "Equipment", "Peralatan", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Build civil works", "Bangun pekerjaan sipil", 240, "CON", "Civil works", "Pekerjaan sipil", false],
+        ["Install electromechanical plant", "Pasang peralatan elektromekanik", 60, "CON", "Installed units", "Unit terpasang", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Fill, test and synchronise", "Isi, uji dan sinkronkan", 30, "ENG", "Commercial operation record", "Berita acara operasi komersial", false]
+      ]}
+    ]
+  },
+  "geothermal": {
+    "name": {"en": "Geothermal plant", "id": "PLTP"},
+    "risks": [{"en": "Wells deliver less steam than expected", "id": "Sumur menghasilkan uap lebih sedikit"}],
+    "phases": [
+      {"en": "Exploration", "id": "Eksplorasi", "tasks": [
+        ["Survey geoscience", "Survei geosains", 60, "DEV", "Resource model", "Model sumber daya", false],
+        ["Drill exploration wells", "Bor sumur eksplorasi", 90, "CON", "Well test data", "Data uji sumur", false]
+      ]},
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Confirm resource and finance", "Konfirmasi sumber daya dan pendanaan", 40, "PM", "Investment decision", "Keputusan investasi", false],
+        ["Design steam field and plant", "Rancang lapangan uap dan pembangkit", 60, "ENG", "Design package", "Paket desain", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Drill production wells", "Bor sumur produksi", 150, "CON", "Production wells", "Sumur produksi", false],
+        ["Procure turbine plant", "Adakan unit turbin", 150, "PRO", "Equipment", "Peralatan", true]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Commission plant safely", "Komisioning dengan aman", 30, "HSE", "Commissioning record", "Catatan komisioning", false]
+      ]}
+    ]
+  },
+  "power-generation": {
+    "name": {"en": "Power generation plant", "id": "Pembangkit listrik"},
+    "risks": [{"en": "Fuel supply contract is not closed", "id": "Kontrak pasokan bahan bakar belum final"}],
+    "phases": [
+      {"en": "Development", "id": "Pengembangan", "tasks": [
+        ["Confirm demand and offtake", "Konfirmasi permintaan dan pembelian daya", 30, "DEV", "Offtake agreement", "Perjanjian jual beli", false],
+        ["Permit and finance", "Urus izin dan pendanaan", 60, "PM", "Financial close", "Financial close", false]
+      ]},
+      {"en": "Engineering", "id": "Rekayasa", "tasks": [
+        ["Design plant", "Rancang pembangkit", 60, "ENG", "Design package", "Paket desain", false],
+        ["Procure main equipment", "Adakan peralatan utama", 150, "PRO", "Equipment", "Peralatan", false]
+      ]},
+      {"en": "Construction", "id": "Konstruksi", "tasks": [
+        ["Build and install", "Bangun dan pasang", 180, "CON", "Mechanical completion", "Penyelesaian mekanik", false]
+      ]},
+      {"en": "Commissioning", "id": "Komisioning", "tasks": [
+        ["Test emissions and performance", "Uji emisi dan kinerja", 30, "HSE", "Test report", "Laporan uji", false]
+      ]}
+    ]
+  }
+}

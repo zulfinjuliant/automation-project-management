@@ -1,0 +1,74 @@
+{
+  "impact-assessment": {
+    "name": {"en": "Environmental impact assessment", "id": "Kajian dampak lingkungan"},
+    "risks": [{"en": "Seasonal baseline data is missed", "id": "Data baseline musiman terlewat"}],
+    "phases": [
+      {"en": "Screening", "id": "Penapisan", "tasks": [
+        ["Screen and scope", "Penapisan dan pelingkupan", 10, "ENV", "Scoping document", "Dokumen pelingkupan", false],
+        ["Consult community early", "Konsultasi awal dengan masyarakat", 8, "SOC", "Consultation record", "Catatan konsultasi", false]
+      ]},
+      {"en": "Baseline", "id": "Rona awal", "tasks": [
+        ["Sample air, water and soil", "Ambil sampel udara, air dan tanah", 30, "LAB", "Laboratory results", "Hasil laboratorium", false],
+        ["Survey social baseline", "Survei sosial", 20, "SOC", "Social survey", "Survei sosial", true]
+      ]},
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Assess impacts and write plan", "Kaji dampak dan susun rencana pengelolaan", 20, "ENV", "Assessment report", "Dokumen kajian", false],
+        ["Review with authority", "Sidang bersama instansi", 30, "PM", "Approval", "Persetujuan", false]
+      ]}
+    ]
+  },
+  "waste-management": {
+    "name": {"en": "Waste management", "id": "Pengelolaan limbah"},
+    "risks": [{"en": "Waste volumes differ from estimates", "id": "Volume limbah berbeda dari estimasi"}],
+    "phases": [
+      {"en": "Audit", "id": "Audit", "tasks": [
+        ["Audit waste streams", "Audit aliran limbah", 15, "ENV", "Waste audit", "Audit limbah", false],
+        ["Analyse waste samples", "Analisis sampel limbah", 15, "LAB", "Characterisation", "Karakterisasi", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design segregation and treatment", "Rancang pemilahan dan pengolahan", 15, "ENV", "Management design", "Desain pengelolaan", false],
+        ["Contract licensed handlers", "Kontrak pengolah berizin", 15, "PM", "Contracts", "Kontrak", false]
+      ]},
+      {"en": "Rollout", "id": "Penerapan", "tasks": [
+        ["Train staff and community", "Latih staf dan masyarakat", 8, "SOC", "Training record", "Catatan pelatihan", false],
+        ["Monitor and report", "Pantau dan laporkan", 30, "ESG", "Waste report", "Laporan limbah", false]
+      ]}
+    ]
+  },
+  "esg": {
+    "name": {"en": "ESG programme", "id": "Program ESG"},
+    "risks": [{"en": "Data for the metrics is not available", "id": "Data metrik tidak tersedia"}],
+    "phases": [
+      {"en": "Materiality", "id": "Materialitas", "tasks": [
+        ["Identify material topics", "Identifikasi topik material", 10, "ESG", "Materiality matrix", "Matriks materialitas", false],
+        ["Engage stakeholders", "Libatkan pemangku kepentingan", 10, "SOC", "Engagement record", "Catatan pelibatan", false]
+      ]},
+      {"en": "Baseline", "id": "Baseline", "tasks": [
+        ["Collect emissions and resource data", "Kumpulkan data emisi dan sumber daya", 20, "ENV", "Data baseline", "Baseline data", false],
+        ["Set targets", "Tetapkan target", 8, "PM", "Targets", "Target", false]
+      ]},
+      {"en": "Report", "id": "Pelaporan", "tasks": [
+        ["Write sustainability report", "Susun laporan keberlanjutan", 20, "ESG", "Report", "Laporan", false],
+        ["Obtain assurance", "Peroleh asurans", 10, "PM", "Assurance statement", "Pernyataan asurans", false]
+      ]}
+    ]
+  },
+  "conservation": {
+    "name": {"en": "Conservation project", "id": "Proyek konservasi"},
+    "risks": [{"en": "Local support for the protected area is lost", "id": "Dukungan warga atas kawasan lindung hilang"}],
+    "phases": [
+      {"en": "Survey", "id": "Survei", "tasks": [
+        ["Survey habitat and species", "Survei habitat dan spesies", 30, "ENV", "Biodiversity survey", "Survei keanekaragaman hayati", false],
+        ["Map community land use", "Petakan pemanfaatan lahan warga", 20, "SOC", "Land use map", "Peta pemanfaatan lahan", true]
+      ]},
+      {"en": "Plan", "id": "Rencana", "tasks": [
+        ["Agree conservation plan", "Sepakati rencana konservasi", 15, "PM", "Management plan", "Rencana pengelolaan", false],
+        ["Secure funding", "Amankan pendanaan", 20, "ESG", "Funding agreement", "Perjanjian pendanaan", false]
+      ]},
+      {"en": "Action", "id": "Aksi", "tasks": [
+        ["Restore and patrol", "Restorasi dan patroli", 90, "ENV", "Restored area", "Area terestorasi", false],
+        ["Monitor indicators", "Pantau indikator", 20, "LAB", "Monitoring data", "Data pemantauan", false]
+      ]}
+    ]
+  }
+}

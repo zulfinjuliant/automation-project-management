@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+dist/
+out/
+
+# Local installs made by setup.sh
+.agents/
+.claude/
+.hermes/
+.qoder/

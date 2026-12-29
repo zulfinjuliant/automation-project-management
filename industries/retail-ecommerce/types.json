@@ -1,0 +1,75 @@
+{
+  "store-expansion": {
+    "name": {"en": "Store expansion", "id": "Ekspansi toko"},
+    "risks": [{"en": "Lease signing slips", "id": "Penandatanganan sewa mundur"}],
+    "phases": [
+      {"en": "Site", "id": "Lokasi", "tasks": [
+        ["Screen locations and build case", "Saring lokasi dan susun kasus", 15, "OPS", "Site case", "Kasus lokasi", false],
+        ["Sign lease and permits", "Tandatangani sewa dan izin", 20, "PM", "Lease", "Kontrak sewa", false]
+      ]},
+      {"en": "Fit-out", "id": "Fit-out", "tasks": [
+        ["Fit out store", "Siapkan interior toko", 30, "OPS", "Store", "Toko", false],
+        ["Plan range and buy stock", "Rencanakan produk dan beli stok", 25, "MER", "Opening stock", "Stok pembukaan", true]
+      ]},
+      {"en": "Opening", "id": "Pembukaan", "tasks": [
+        ["Hire and train team", "Rekrut dan latih tim", 10, "OPS", "Trained team", "Tim terlatih", false],
+        ["Run opening campaign", "Jalankan kampanye pembukaan", 10, "MKT", "Campaign", "Kampanye", true],
+        ["Review first month", "Tinjau bulan pertama", 20, "PM", "Sales review", "Tinjauan penjualan", false]
+      ]}
+    ]
+  },
+  "merchandising": {
+    "name": {"en": "Merchandising", "id": "Merchandising"},
+    "risks": [{"en": "Stock arrives after the season starts", "id": "Stok tiba setelah musim dimulai"}],
+    "phases": [
+      {"en": "Analysis", "id": "Analisis", "tasks": [
+        ["Analyse sales and margin", "Analisis penjualan dan margin", 8, "MER", "Category review", "Tinjauan kategori", false],
+        ["Plan assortment and price", "Rencanakan ragam dan harga", 10, "MER", "Assortment plan", "Rencana ragam produk", false]
+      ]},
+      {"en": "Buying", "id": "Pembelian", "tasks": [
+        ["Order and receive stock", "Pesan dan terima stok", 35, "MER", "Stock received", "Stok diterima", false],
+        ["Prepare displays and content", "Siapkan display dan konten", 20, "MKT", "Displays", "Display", true]
+      ]},
+      {"en": "Season", "id": "Musim jual", "tasks": [
+        ["Launch range in stores and online", "Luncurkan di toko dan daring", 5, "OPS", "Live range", "Produk tayang", false],
+        ["Track sell-through and markdown", "Pantau sell-through dan diskon", 30, "MER", "Sell-through report", "Laporan sell-through", false]
+      ]}
+    ]
+  },
+  "retail-operations": {
+    "name": {"en": "Retail operations", "id": "Operasional ritel"},
+    "risks": [{"en": "Store staff turnover is high", "id": "Pergantian staf toko tinggi"}],
+    "phases": [
+      {"en": "Diagnose", "id": "Diagnosis", "tasks": [
+        ["Audit store standards", "Audit standar toko", 10, "OPS", "Store audit", "Audit toko", false],
+        ["Analyse shrink and availability", "Analisis susut dan ketersediaan", 8, "MER", "Loss analysis", "Analisis kehilangan", false]
+      ]},
+      {"en": "Improve", "id": "Perbaikan", "tasks": [
+        ["Redesign store routines", "Rancang ulang rutinitas toko", 10, "OPS", "Operating standard", "Standar operasional", false],
+        ["Pilot in selected stores", "Uji di toko terpilih", 20, "OPS", "Pilot results", "Hasil uji coba", false]
+      ]},
+      {"en": "Scale", "id": "Perluasan", "tasks": [
+        ["Train all stores", "Latih seluruh toko", 20, "OPS", "Training record", "Catatan pelatihan", false],
+        ["Review measures", "Tinjau ukuran kinerja", 5, "PM", "Review report", "Laporan tinjauan", false]
+      ]}
+    ]
+  },
+  "marketplace-operations": {
+    "name": {"en": "Marketplace operations", "id": "Operasional marketplace"},
+    "risks": [{"en": "A platform policy change suspends listings", "id": "Perubahan aturan platform menangguhkan produk"}],
+    "phases": [
+      {"en": "Setup", "id": "Persiapan", "tasks": [
+        ["Register stores and verify", "Daftarkan dan verifikasi toko", 5, "ECM", "Seller accounts", "Akun penjual", false],
+        ["Prepare catalogue and pricing", "Siapkan katalog dan harga", 10, "MER", "Catalogue", "Katalog", false]
+      ]},
+      {"en": "Integration", "id": "Integrasi", "tasks": [
+        ["List products", "Unggah produk", 8, "ECM", "Live listings", "Produk tayang", false],
+        ["Set up fulfilment", "Atur pemenuhan pesanan", 12, "OPS", "Fulfilment process", "Proses pemenuhan", true]
+      ]},
+      {"en": "Growth", "id": "Pertumbuhan", "tasks": [
+        ["Run promotions", "Jalankan promosi", 20, "MKT", "Promotion results", "Hasil promosi", false],
+        ["Review ratings and returns", "Tinjau rating dan retur", 10, "ECM", "Service report", "Laporan layanan", false]
+      ]}
+    ]
+  }
+}

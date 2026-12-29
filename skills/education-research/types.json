@@ -1,0 +1,80 @@
+{
+  "educational-program": {
+    "name": {"en": "Educational programme", "id": "Program pendidikan"},
+    "risks": [{"en": "Enrolment is below target", "id": "Pendaftar di bawah target"}],
+    "phases": [
+      {"en": "Needs", "id": "Kebutuhan", "tasks": [
+        ["Analyse learner and employer needs", "Analisis kebutuhan peserta dan industri", 15, "RES", "Needs analysis", "Analisis kebutuhan", false],
+        ["Approve programme case", "Setujui usulan program", 8, "PM", "Approval", "Persetujuan", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design courses and assessment", "Rancang mata ajar dan penilaian", 25, "CUR", "Course design", "Desain mata ajar", false],
+        ["Recruit teaching staff", "Rekrut pengajar", 20, "ADM", "Teaching team", "Tim pengajar", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Admit learners", "Terima peserta", 30, "ADM", "Enrolment list", "Daftar peserta", false],
+        ["Deliver first intake", "Selenggarakan angkatan pertama", 90, "LEC", "Learner results", "Hasil belajar", false]
+      ]},
+      {"en": "Review", "id": "Evaluasi", "tasks": [
+        ["Evaluate and improve", "Evaluasi dan perbaiki", 10, "CUR", "Evaluation report", "Laporan evaluasi", false]
+      ]}
+    ]
+  },
+  "curriculum-development": {
+    "name": {"en": "Curriculum development", "id": "Pengembangan kurikulum"},
+    "risks": [{"en": "Accreditation requirements change", "id": "Persyaratan akreditasi berubah"}],
+    "phases": [
+      {"en": "Review", "id": "Tinjauan", "tasks": [
+        ["Review current curriculum", "Tinjau kurikulum saat ini", 15, "CUR", "Review report", "Laporan tinjauan", false],
+        ["Consult stakeholders", "Konsultasi pemangku kepentingan", 10, "PM", "Consultation record", "Catatan konsultasi", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Set learning outcomes", "Tetapkan capaian pembelajaran", 10, "CUR", "Learning outcomes", "Capaian pembelajaran", false],
+        ["Write syllabi and materials", "Susun silabus dan bahan ajar", 30, "LEC", "Syllabi", "Silabus", false]
+      ]},
+      {"en": "Adoption", "id": "Pengesahan", "tasks": [
+        ["Approve curriculum", "Sahkan kurikulum", 20, "ADM", "Approval decree", "SK pengesahan", false],
+        ["Train lecturers and pilot", "Latih pengajar dan uji coba", 20, "LEC", "Pilot results", "Hasil uji coba", false]
+      ]}
+    ]
+  },
+  "academic-research": {
+    "name": {"en": "Academic research", "id": "Riset akademik"},
+    "risks": [{"en": "Funding is released late", "id": "Dana cair terlambat"}],
+    "phases": [
+      {"en": "Proposal", "id": "Proposal", "tasks": [
+        ["Review literature", "Tinjau pustaka", 20, "RES", "Literature review", "Tinjauan pustaka", false],
+        ["Write proposal and ethics file", "Tulis proposal dan berkas etik", 15, "RES", "Proposal", "Proposal", false]
+      ]},
+      {"en": "Funding", "id": "Pendanaan", "tasks": [
+        ["Obtain funding and clearance", "Peroleh dana dan izin etik", 40, "ADM", "Grant and clearance", "Hibah dan izin etik", false]
+      ]},
+      {"en": "Research", "id": "Penelitian", "tasks": [
+        ["Collect data", "Kumpulkan data", 60, "RES", "Dataset", "Data penelitian", false],
+        ["Analyse data", "Analisis data", 30, "RES", "Findings", "Temuan", false]
+      ]},
+      {"en": "Publication", "id": "Publikasi", "tasks": [
+        ["Write and submit paper", "Tulis dan kirim artikel", 30, "LEC", "Manuscript", "Naskah", false],
+        ["Report to funder", "Laporkan ke pemberi dana", 5, "PM", "Final report", "Laporan akhir", false]
+      ]}
+    ]
+  },
+  "institutional-development": {
+    "name": {"en": "Institutional development", "id": "Pengembangan institusi"},
+    "risks": [{"en": "Leadership changes before adoption", "id": "Pimpinan berganti sebelum penerapan"}],
+    "phases": [
+      {"en": "Assessment", "id": "Kajian", "tasks": [
+        ["Assess institution against standards", "Nilai institusi terhadap standar", 20, "ADM", "Self assessment", "Evaluasi diri", false],
+        ["Gather staff and student views", "Kumpulkan pandangan civitas", 10, "RES", "Survey results", "Hasil survei", false]
+      ]},
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Draft development plan", "Susun rencana pengembangan", 20, "PM", "Development plan", "Rencana pengembangan", false],
+        ["Approve plan and budget", "Setujui rencana dan anggaran", 8, "ADM", "Approval", "Persetujuan", false]
+      ]},
+      {"en": "Implementation", "id": "Pelaksanaan", "tasks": [
+        ["Run priority initiatives", "Jalankan inisiatif prioritas", 90, "ADM", "Initiative results", "Hasil inisiatif", false],
+        ["Review and accredit", "Tinjau dan akreditasi", 30, "PM", "Accreditation file", "Berkas akreditasi", false]
+      ]}
+    ]
+  }
+}

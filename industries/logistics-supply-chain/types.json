@@ -1,0 +1,74 @@
+{
+  "warehouse-management": {
+    "name": {"en": "Warehouse management", "id": "Manajemen gudang"},
+    "risks": [{"en": "Stock accuracy drops during the move", "id": "Akurasi stok turun saat perpindahan"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Profile orders and storage", "Profilkan pesanan dan penyimpanan", 8, "INV", "Order profile", "Profil pesanan", false],
+        ["Design layout and process", "Rancang tata letak dan proses", 10, "WH", "Layout", "Tata letak", false]
+      ]},
+      {"en": "Setup", "id": "Persiapan", "tasks": [
+        ["Buy racking and handling equipment", "Adakan rak dan alat angkut", 25, "PRO", "Equipment", "Peralatan", false],
+        ["Install and label locations", "Pasang dan beri label lokasi", 10, "WH", "Ready warehouse", "Gudang siap", false]
+      ]},
+      {"en": "Go-live", "id": "Go-live", "tasks": [
+        ["Train staff and count stock", "Latih staf dan hitung stok", 5, "WH", "Count results", "Hasil hitung", false],
+        ["Start operation and stabilise", "Mulai operasi dan stabilkan", 15, "INV", "Accuracy report", "Laporan akurasi", false]
+      ]}
+    ]
+  },
+  "procurement": {
+    "name": {"en": "Procurement", "id": "Pengadaan"},
+    "risks": [{"en": "Bids exceed the estimate", "id": "Penawaran melebihi estimasi"}],
+    "phases": [
+      {"en": "Requirement", "id": "Kebutuhan", "tasks": [
+        ["Define specification and budget", "Tetapkan spesifikasi dan anggaran", 8, "PRO", "Specification", "Spesifikasi", false],
+        ["Approve sourcing plan", "Setujui strategi pengadaan", 3, "PM", "Sourcing plan", "Rencana pengadaan", false]
+      ]},
+      {"en": "Tender", "id": "Tender", "tasks": [
+        ["Invite and receive bids", "Undang dan terima penawaran", 20, "PRO", "Bids", "Penawaran", false],
+        ["Evaluate and negotiate", "Evaluasi dan negosiasi", 10, "PRO", "Evaluation report", "Laporan evaluasi", false]
+      ]},
+      {"en": "Contract", "id": "Kontrak", "tasks": [
+        ["Award contract", "Tetapkan pemenang", 5, "PM", "Contract", "Kontrak", false],
+        ["Receive and verify goods", "Terima dan verifikasi barang", 20, "WH", "Receipt records", "Berita acara terima", false]
+      ]}
+    ]
+  },
+  "distribution": {
+    "name": {"en": "Distribution network", "id": "Jaringan distribusi"},
+    "risks": [{"en": "Carrier capacity is short at peak", "id": "Kapasitas pengangkut kurang saat puncak"}],
+    "phases": [
+      {"en": "Analysis", "id": "Analisis", "tasks": [
+        ["Analyse demand by region", "Analisis permintaan per wilayah", 10, "INV", "Demand map", "Peta permintaan", false],
+        ["Model network and routes", "Modelkan jaringan dan rute", 10, "TRN", "Network model", "Model jaringan", false]
+      ]},
+      {"en": "Contracting", "id": "Kontrak", "tasks": [
+        ["Select carriers and depots", "Pilih pengangkut dan depo", 20, "PRO", "Carrier contracts", "Kontrak pengangkut", false],
+        ["Prepare depot operations", "Siapkan operasi depo", 10, "WH", "Depot procedures", "Prosedur depo", false]
+      ]},
+      {"en": "Rollout", "id": "Penerapan", "tasks": [
+        ["Pilot routes", "Uji coba rute", 10, "TRN", "Pilot results", "Hasil uji coba", false],
+        ["Roll out network", "Terapkan jaringan", 20, "TRN", "Service report", "Laporan layanan", false]
+      ]}
+    ]
+  },
+  "inventory-management": {
+    "name": {"en": "Inventory management", "id": "Manajemen persediaan"},
+    "risks": [{"en": "Master data is wrong", "id": "Data master keliru"}],
+    "phases": [
+      {"en": "Baseline", "id": "Baseline", "tasks": [
+        ["Clean item master data", "Bersihkan data master barang", 10, "INV", "Item master", "Master barang", false],
+        ["Count current stock", "Hitung stok saat ini", 5, "WH", "Stock count", "Hasil stok opname", true]
+      ]},
+      {"en": "Policy", "id": "Kebijakan", "tasks": [
+        ["Classify items and set reorder points", "Klasifikasi barang dan titik pemesanan ulang", 10, "INV", "Stock policy", "Kebijakan stok", false],
+        ["Agree supplier lead times", "Sepakati lead time pemasok", 8, "PRO", "Lead time list", "Daftar lead time", false]
+      ]},
+      {"en": "Embed", "id": "Penerapan", "tasks": [
+        ["Apply cycle counting", "Jalankan cycle count", 20, "WH", "Count records", "Catatan hitung", false],
+        ["Review stock turns", "Tinjau perputaran stok", 3, "PM", "Review report", "Laporan tinjauan", false]
+      ]}
+    ]
+  }
+}

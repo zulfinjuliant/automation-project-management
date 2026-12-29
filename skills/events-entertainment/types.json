@@ -1,0 +1,93 @@
+{
+  "concert": {
+    "name": {"en": "Concert", "id": "Konser"},
+    "risks": [{"en": "Headline artist cancels", "id": "Artis utama batal"}],
+    "phases": [
+      {"en": "Booking", "id": "Pemesanan", "tasks": [
+        ["Book artist and venue", "Kontrak artis dan venue", 15, "PRG", "Contracts", "Kontrak", false],
+        ["Obtain permits", "Urus izin keramaian", 20, "SEC", "Permits", "Izin", false]
+      ]},
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Sell tickets and promote", "Jual tiket dan promosi", 40, "MKT", "Ticket sales", "Penjualan tiket", false],
+        ["Plan stage, sound and light", "Rencanakan panggung, suara dan lampu", 15, "VEN", "Technical plan", "Rencana teknis", true]
+      ]},
+      {"en": "Show", "id": "Pertunjukan", "tasks": [
+        ["Build stage and soundcheck", "Bangun panggung dan soundcheck", 3, "VEN", "Ready stage", "Panggung siap", false],
+        ["Run show and strike", "Gelar dan bongkar", 2, "PRG", "Show report", "Laporan acara", false]
+      ]}
+    ]
+  },
+  "exhibition": {
+    "name": {"en": "Exhibition", "id": "Pameran"},
+    "risks": [{"en": "Exhibitor sales miss target", "id": "Penjualan stan di bawah target"}],
+    "phases": [
+      {"en": "Planning", "id": "Perencanaan", "tasks": [
+        ["Set theme and book venue", "Tetapkan tema dan pesan venue", 10, "PRG", "Event plan", "Rencana acara", false],
+        ["Design floor plan", "Rancang denah", 8, "VEN", "Floor plan", "Denah", false]
+      ]},
+      {"en": "Sales", "id": "Penjualan", "tasks": [
+        ["Sell stands and sponsorship", "Jual stan dan sponsor", 50, "MKT", "Exhibitor contracts", "Kontrak peserta", false],
+        ["Appoint contractors and safety", "Tunjuk kontraktor dan keamanan", 20, "SEC", "Safety plan", "Rencana keamanan", true]
+      ]},
+      {"en": "Event", "id": "Acara", "tasks": [
+        ["Build stands", "Bangun stan", 4, "VEN", "Built hall", "Aula siap", false],
+        ["Run exhibition and close", "Gelar pameran dan tutup", 5, "PRG", "Visitor report", "Laporan pengunjung", false]
+      ]}
+    ]
+  },
+  "conference": {
+    "name": {"en": "Conference", "id": "Konferensi"},
+    "risks": [{"en": "Key speakers withdraw", "id": "Pembicara utama mundur"}],
+    "phases": [
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Set agenda and budget", "Susun agenda dan anggaran", 8, "PRG", "Agenda", "Agenda", false],
+        ["Book venue", "Pesan tempat", 5, "VEN", "Venue contract", "Kontrak tempat", false]
+      ]},
+      {"en": "Build", "id": "Persiapan", "tasks": [
+        ["Invite speakers", "Undang pembicara", 30, "PRG", "Speaker list", "Daftar pembicara", false],
+        ["Open registration and promote", "Buka pendaftaran dan promosi", 40, "MKT", "Registrations", "Pendaftar", true]
+      ]},
+      {"en": "Delivery", "id": "Pelaksanaan", "tasks": [
+        ["Rehearse and check safety", "Gladi dan cek keamanan", 3, "SEC", "Run sheet", "Run sheet", false],
+        ["Run conference", "Gelar konferensi", 3, "PM", "Feedback", "Masukan peserta", false]
+      ]}
+    ]
+  },
+  "festival": {
+    "name": {"en": "Festival", "id": "Festival"},
+    "risks": [{"en": "Severe weather on event days", "id": "Cuaca buruk saat acara"}],
+    "phases": [
+      {"en": "Concept", "id": "Konsep", "tasks": [
+        ["Define programme and site", "Tetapkan program dan lokasi", 15, "PRG", "Festival concept", "Konsep festival", false],
+        ["Secure sponsors", "Dapatkan sponsor", 30, "MKT", "Sponsor agreements", "Perjanjian sponsor", false]
+      ]},
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Obtain permits and safety plan", "Urus izin dan rencana keamanan", 30, "SEC", "Permits and plan", "Izin dan rencana", false],
+        ["Contract vendors and performers", "Kontrak tenant dan penampil", 30, "VEN", "Contracts", "Kontrak", true]
+      ]},
+      {"en": "Event", "id": "Acara", "tasks": [
+        ["Build site", "Bangun lokasi", 7, "VEN", "Ready site", "Lokasi siap", false],
+        ["Run festival and restore site", "Gelar festival dan pulihkan lokasi", 8, "PM", "Closing report", "Laporan penutupan", false]
+      ]}
+    ]
+  },
+  "sports-event": {
+    "name": {"en": "Sports event", "id": "Acara olahraga"},
+    "risks": [{"en": "Venue is not certified in time", "id": "Venue belum tersertifikasi tepat waktu"}],
+    "phases": [
+      {"en": "Organisation", "id": "Organisasi", "tasks": [
+        ["Agree rules and schedule with federation", "Sepakati aturan dan jadwal dengan federasi", 15, "PRG", "Technical handbook", "Buku teknis", false],
+        ["Certify venue", "Sertifikasi venue", 20, "VEN", "Venue certificate", "Sertifikat venue", false]
+      ]},
+      {"en": "Preparation", "id": "Persiapan", "tasks": [
+        ["Register athletes and officials", "Daftarkan atlet dan perangkat", 25, "PM", "Entry list", "Daftar peserta", false],
+        ["Plan medical and security", "Rencanakan medis dan keamanan", 15, "SEC", "Safety plan", "Rencana keamanan", true],
+        ["Sell tickets and broadcast rights", "Jual tiket dan hak siar", 40, "MKT", "Sales", "Penjualan", true]
+      ]},
+      {"en": "Competition", "id": "Pertandingan", "tasks": [
+        ["Run competition", "Gelar pertandingan", 10, "PRG", "Results", "Hasil pertandingan", false],
+        ["Close and report", "Tutup dan laporkan", 5, "PM", "Final report", "Laporan akhir", false]
+      ]}
+    ]
+  }
+}

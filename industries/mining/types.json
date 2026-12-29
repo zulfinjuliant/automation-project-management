@@ -1,0 +1,74 @@
+{
+  "mining-operations": {
+    "name": {"en": "Mining operations", "id": "Operasi tambang"},
+    "risks": [{"en": "Heavy rain stops hauling", "id": "Hujan lebat menghentikan pengangkutan"}],
+    "phases": [
+      {"en": "Plan", "id": "Rencana", "tasks": [
+        ["Set production and grade targets", "Tetapkan target produksi dan kadar", 8, "MIN", "Mine plan", "Rencana tambang", false],
+        ["Plan fleet and manpower", "Rencanakan alat dan tenaga", 8, "OPS", "Resource plan", "Rencana sumber daya", false]
+      ]},
+      {"en": "Readiness", "id": "Kesiapan", "tasks": [
+        ["Verify permits and environment controls", "Verifikasi izin dan pengendalian lingkungan", 10, "ENV", "Compliance check", "Cek kepatuhan", false],
+        ["Model short term geology", "Model geologi jangka pendek", 10, "GEO", "Grade model", "Model kadar", true]
+      ]},
+      {"en": "Operate", "id": "Operasi", "tasks": [
+        ["Mine, haul and reconcile", "Gali, angkut dan rekonsiliasi", 60, "OPS", "Production records", "Catatan produksi", false],
+        ["Review plant recovery", "Tinjau perolehan pabrik", 5, "MET", "Recovery report", "Laporan perolehan", false]
+      ]}
+    ]
+  },
+  "exploration": {
+    "name": {"en": "Mineral exploration", "id": "Eksplorasi mineral"},
+    "risks": [{"en": "Drill results do not support a resource", "id": "Hasil bor tidak mendukung sumber daya"}],
+    "phases": [
+      {"en": "Target", "id": "Target", "tasks": [
+        ["Compile data and map", "Kompilasi data dan pemetaan", 20, "GEO", "Geological map", "Peta geologi", false],
+        ["Obtain land access and permits", "Urus akses lahan dan izin", 20, "PM", "Permits", "Izin", false]
+      ]},
+      {"en": "Field work", "id": "Kerja lapangan", "tasks": [
+        ["Sample and survey geophysics", "Ambil sampel dan survei geofisika", 30, "GEO", "Sample results", "Hasil sampel", false],
+        ["Manage environment and community", "Kelola lingkungan dan masyarakat", 30, "ENV", "Community log", "Catatan masyarakat", true]
+      ]},
+      {"en": "Drilling", "id": "Pengeboran", "tasks": [
+        ["Drill and log core", "Bor dan deskripsi inti", 60, "GEO", "Drill database", "Basis data bor", false],
+        ["Estimate mineral resource", "Estimasi sumber daya mineral", 20, "MIN", "Resource statement", "Laporan sumber daya", false]
+      ]}
+    ]
+  },
+  "mineral-processing": {
+    "name": {"en": "Mineral processing plant", "id": "Pabrik pengolahan mineral"},
+    "risks": [{"en": "Ore behaves differently from test samples", "id": "Bijih berperilaku berbeda dari sampel uji"}],
+    "phases": [
+      {"en": "Test work", "id": "Uji metalurgi", "tasks": [
+        ["Sample ore types", "Ambil sampel tipe bijih", 15, "GEO", "Sample set", "Set sampel", false],
+        ["Run metallurgical tests", "Lakukan uji metalurgi", 45, "MET", "Test report", "Laporan uji", false]
+      ]},
+      {"en": "Design", "id": "Desain", "tasks": [
+        ["Design flowsheet and plant", "Rancang alur proses dan pabrik", 40, "MET", "Process design", "Desain proses", false],
+        ["Approve tailings and environment plan", "Setujui rencana tailing dan lingkungan", 30, "ENV", "Approved plan", "Rencana disetujui", false]
+      ]},
+      {"en": "Build and ramp up", "id": "Bangun dan ramp-up", "tasks": [
+        ["Build plant", "Bangun pabrik", 150, "OPS", "Plant", "Pabrik", false],
+        ["Commission and ramp up", "Komisioning dan ramp-up", 45, "MET", "Ramp-up report", "Laporan ramp-up", false]
+      ]}
+    ]
+  },
+  "mine-development": {
+    "name": {"en": "Mine development", "id": "Pengembangan tambang"},
+    "risks": [{"en": "Land and forestry permits are delayed", "id": "Izin lahan dan kehutanan tertunda"}],
+    "phases": [
+      {"en": "Feasibility", "id": "Kelayakan", "tasks": [
+        ["Finalise reserves and mine plan", "Finalkan cadangan dan rencana tambang", 40, "MIN", "Feasibility study", "Studi kelayakan", false],
+        ["Approve environmental study", "Setujui studi lingkungan", 60, "ENV", "Environmental approval", "Persetujuan lingkungan", true]
+      ]},
+      {"en": "Infrastructure", "id": "Infrastruktur", "tasks": [
+        ["Build access, camp and power", "Bangun akses, camp dan listrik", 90, "OPS", "Site infrastructure", "Infrastruktur lokasi", false],
+        ["Pre-strip and grade control", "Pengupasan awal dan kontrol kadar", 60, "MIN", "Exposed ore", "Bijih tersingkap", false]
+      ]},
+      {"en": "Start", "id": "Mulai produksi", "tasks": [
+        ["Commission process plant", "Komisioning pabrik", 30, "MET", "Commissioned plant", "Pabrik siap", false],
+        ["Hand over to operations", "Serahkan ke operasi", 5, "PM", "Handover record", "Berita acara serah terima", false]
+      ]}
+    ]
+  }
+}
