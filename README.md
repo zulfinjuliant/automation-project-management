@@ -1,7 +1,7 @@
 <h1>
 <picture>
   <source media="(max-width: 600px)" srcset="assets/readme/hero-narrow.svg">
-  <img src="assets/readme/hero.svg" alt="Automation project management. Version 3.2.2. One project file in; forecasts, actions and reports out. Below, the phase schedule of the construction demo with simulated data: status date 9 April, target finish 16 July, forecast finish 22 July." width="100%">
+  <img src="assets/readme/hero.svg" alt="Automation project management (for non-ICT). Version 3.2.2. One project file in; forecasts, actions and reports out. Below, the phase schedule of the construction demo with simulated data: status date 9 April, target finish 16 July, forecast finish 22 July." width="100%">
 </picture>
 </h1>
 

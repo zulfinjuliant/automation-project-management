@@ -89,22 +89,24 @@ def hero(narrow):
     assert late > 0, "the hero says the demo is late; reword it if the demo changes"
     title = "Automation project management"
     if narrow:
-        c = Canvas(720, 1294, BLUE, title)
+        c = Canvas(720, 1358, BLUE, title)
         margin, size, pitch, height = 40, 100, 100, 32
         for n, word in enumerate(("Automation", "project", "management")):
             c.text(margin, 128 + n * 102, word, size, WHITE, 600)
+        c.text(margin, 402, "(for non-ICT)", 48, WHITE, 600)
         for n, part in enumerate(("One project file in. Forecasts,", "actions and reports out.")):
-            c.text(margin, 410 + n * 44, part, 34, SOFT)
-        c.text(margin, 506, f"Version {VERSION}", 30, WHITE, 600)
-        top = 550
+            c.text(margin, 474 + n * 44, part, 34, SOFT)
+        c.text(margin, 570, f"Version {VERSION}", 30, WHITE, 600)
+        top = 614
     else:
-        c = Canvas(1280, 800, BLUE, title)
+        c = Canvas(1280, 872, BLUE, title)
         margin, size, pitch, height = 64, 116, 48, 30
         c.text(margin, 152, "Automation", size, WHITE, 600)
         c.text(margin, 270, "project management", size, WHITE, 600)
-        c.text(margin, 340, "One project file in. Forecasts, actions and reports out.", 34, SOFT)
-        c.text(c.width - margin, 340, f"Version {VERSION}", 28, WHITE, 600, "end")
-        top = 408
+        c.text(margin, 346, "(for non-ICT)", 56, WHITE, 600)
+        c.text(margin, 412, "One project file in. Forecasts, actions and reports out.", 34, SOFT)
+        c.text(c.width - margin, 412, f"Version {VERSION}", 28, WHITE, 600, "end")
+        top = 480
 
     bars = phases()
     first = bars[0][1]
