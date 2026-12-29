@@ -570,7 +570,7 @@ def build(out):
     for name, draw in PICTURES.items():
         for narrow in (False, True):
             path = out / f"{name}{'-narrow' if narrow else ''}.svg"
-            path.write_text(draw(narrow), encoding="utf-8", newline="\n")
+            path.write_bytes(draw(narrow).encode("utf-8"))
             made.append(path)
     return made
 

@@ -1,0 +1,2 @@
+# scripts/sync_skills.py compares bytes and writes LF, so checkouts must be LF on Windows too.
+* text=auto eol=lf
